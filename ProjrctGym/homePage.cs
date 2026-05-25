@@ -40,8 +40,8 @@ namespace ProjrctGym
 
         private void button2_Click(object sender, EventArgs e)
         {
-            regusterForm regusterForm = new regusterForm();
-            regusterForm.Show();
+            registerForm registerForm = new registerForm();
+            registerForm.Show();
             this.Hide();
         }
 

@@ -7,8 +7,8 @@ E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.GenerateRe
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.CoreCompileInputs.cache
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
-E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.regusterForm.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.homePage.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
