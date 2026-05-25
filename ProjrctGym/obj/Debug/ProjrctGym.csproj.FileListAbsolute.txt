@@ -1,0 +1,14 @@
+E:\programing works\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.exe.config
+E:\programing works\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.exe
+E:\programing works\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.pdb
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.AssemblyReference.cache
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.GenerateResource.cache
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.CoreCompileInputs.cache
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.regusterForm.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.homePage.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
