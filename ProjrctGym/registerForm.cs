@@ -10,22 +10,11 @@ using System.Windows.Forms;
 
 namespace ProjrctGym
 {
-    public partial class regusterForm : Form
+    public partial class registerForm : Form
     {
-        public regusterForm()
+        public registerForm()
         {
             InitializeComponent();
-        }
-
-        
-
- 
-
-        private void button3_Click(object sender, EventArgs e)
-        {
-            this.Close();
-            homePage back = new homePage();
-            back.Show();
         }
     }
 }
