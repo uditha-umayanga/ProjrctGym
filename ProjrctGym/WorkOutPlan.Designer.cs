@@ -45,10 +45,12 @@ namespace ProjrctGym
             this.panel1.Controls.Add(this.label2);
             this.panel1.Controls.Add(this.pictureBox1);
             this.panel1.Controls.Add(this.button1);
-            this.panel1.Location = new System.Drawing.Point(12, 12);
+            this.panel1.Location = new System.Drawing.Point(14, 15);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(776, 426);
+            this.panel1.Size = new System.Drawing.Size(873, 532);
             this.panel1.TabIndex = 0;
+            this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
             // button2
             // 
@@ -57,9 +59,10 @@ namespace ProjrctGym
             this.button2.FlatAppearance.BorderSize = 0;
             this.button2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.button2.Location = new System.Drawing.Point(194, 355);
+            this.button2.Location = new System.Drawing.Point(218, 444);
+            this.button2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(136, 42);
+            this.button2.Size = new System.Drawing.Size(153, 52);
             this.button2.TabIndex = 31;
             this.button2.Text = "Back";
             this.button2.UseVisualStyleBackColor = false;
@@ -70,18 +73,19 @@ namespace ProjrctGym
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Britannic Bold", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.label2.Location = new System.Drawing.Point(317, 71);
+            this.label2.Location = new System.Drawing.Point(357, 89);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(136, 33);
+            this.label2.Size = new System.Drawing.Size(159, 40);
             this.label2.TabIndex = 30;
             this.label2.Text = "GyMcare";
             // 
             // pictureBox1
             // 
             this.pictureBox1.Image = global::ProjrctGym.Properties.Resources.icons8_deadlift_50;
-            this.pictureBox1.Location = new System.Drawing.Point(355, 3);
+            this.pictureBox1.Location = new System.Drawing.Point(399, 4);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(58, 65);
+            this.pictureBox1.Size = new System.Drawing.Size(65, 81);
             this.pictureBox1.TabIndex = 29;
             this.pictureBox1.TabStop = false;
             // 
@@ -92,9 +96,10 @@ namespace ProjrctGym
             this.button1.FlatAppearance.BorderSize = 0;
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.button1.Location = new System.Drawing.Point(539, 355);
+            this.button1.Location = new System.Drawing.Point(606, 444);
+            this.button1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(113, 42);
+            this.button1.Size = new System.Drawing.Size(127, 52);
             this.button1.TabIndex = 26;
             this.button1.Text = "Home Page";
             this.button1.UseVisualStyleBackColor = false;
@@ -102,12 +107,13 @@ namespace ProjrctGym
             // 
             // WorkOutPlan
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(900, 562);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "WorkOutPlan";
             this.Text = "WorkOutPlan";
             this.panel1.ResumeLayout(false);
