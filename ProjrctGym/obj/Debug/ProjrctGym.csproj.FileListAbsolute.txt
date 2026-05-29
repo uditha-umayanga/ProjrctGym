@@ -26,3 +26,17 @@ F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.GenerateResource.cache
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.CoreCompileInputs.cache
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
+D:\Documents\Projects\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.exe.config
+D:\Documents\Projects\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.exe
+D:\Documents\Projects\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.pdb
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.AssemblyReference.cache
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.homePage.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.GenerateResource.cache
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.CoreCompileInputs.cache
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
