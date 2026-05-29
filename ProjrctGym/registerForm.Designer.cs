@@ -30,6 +30,7 @@ namespace ProjrctGym
         private void InitializeComponent()
         {
             this.panel2 = new System.Windows.Forms.Panel();
+            this.label10 = new System.Windows.Forms.Label();
             this.button4 = new System.Windows.Forms.Button();
             this.btnRegister = new System.Windows.Forms.Button();
             this.rbOther = new System.Windows.Forms.RadioButton();
@@ -43,7 +44,6 @@ namespace ProjrctGym
             this.txtName = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
-            this.label10 = new System.Windows.Forms.Label();
             this.panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
@@ -72,6 +72,19 @@ namespace ProjrctGym
             this.panel2.Size = new System.Drawing.Size(704, 387);
             this.panel2.TabIndex = 0;
             // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Enabled = false;
+            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label10.ForeColor = System.Drawing.Color.Black;
+            this.label10.Location = new System.Drawing.Point(262, 71);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(146, 29);
+            this.label10.TabIndex = 14;
+            this.label10.Text = "GYMCARE";
+            this.label10.Click += new System.EventHandler(this.label10_Click);
+            // 
             // button4
             // 
             this.button4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(116)))), ((int)(((byte)(10)))));
@@ -82,6 +95,7 @@ namespace ProjrctGym
             this.button4.TabIndex = 13;
             this.button4.Text = "Back to Home";
             this.button4.UseVisualStyleBackColor = false;
+            this.button4.Click += new System.EventHandler(this.button4_Click_1);
             // 
             // btnRegister
             // 
@@ -102,7 +116,7 @@ namespace ProjrctGym
             this.rbOther.ForeColor = System.Drawing.Color.Black;
             this.rbOther.Location = new System.Drawing.Point(436, 241);
             this.rbOther.Name = "rbOther";
-            this.rbOther.Size = new System.Drawing.Size(91, 29);
+            this.rbOther.Size = new System.Drawing.Size(77, 24);
             this.rbOther.TabIndex = 11;
             this.rbOther.TabStop = true;
             this.rbOther.Text = "Other";
@@ -115,7 +129,7 @@ namespace ProjrctGym
             this.rbFemale.ForeColor = System.Drawing.Color.Black;
             this.rbFemale.Location = new System.Drawing.Point(304, 241);
             this.rbFemale.Name = "rbFemale";
-            this.rbFemale.Size = new System.Drawing.Size(108, 29);
+            this.rbFemale.Size = new System.Drawing.Size(91, 24);
             this.rbFemale.TabIndex = 10;
             this.rbFemale.TabStop = true;
             this.rbFemale.Text = "Female";
@@ -128,7 +142,7 @@ namespace ProjrctGym
             this.rbMale.ForeColor = System.Drawing.Color.Black;
             this.rbMale.Location = new System.Drawing.Point(192, 241);
             this.rbMale.Name = "rbMale";
-            this.rbMale.Size = new System.Drawing.Size(84, 29);
+            this.rbMale.Size = new System.Drawing.Size(70, 24);
             this.rbMale.TabIndex = 9;
             this.rbMale.TabStop = true;
             this.rbMale.Text = "Male";
@@ -138,14 +152,14 @@ namespace ProjrctGym
             // 
             this.txtEmail.Location = new System.Drawing.Point(192, 200);
             this.txtEmail.Name = "txtEmail";
-            this.txtEmail.Size = new System.Drawing.Size(348, 30);
+            this.txtEmail.Size = new System.Drawing.Size(348, 26);
             this.txtEmail.TabIndex = 8;
             // 
             // txtContact
             // 
             this.txtContact.Location = new System.Drawing.Point(192, 165);
             this.txtContact.Name = "txtContact";
-            this.txtContact.Size = new System.Drawing.Size(348, 30);
+            this.txtContact.Size = new System.Drawing.Size(348, 26);
             this.txtContact.TabIndex = 7;
             // 
             // label9
@@ -155,7 +169,7 @@ namespace ProjrctGym
             this.label9.ForeColor = System.Drawing.Color.Black;
             this.label9.Location = new System.Drawing.Point(71, 241);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(96, 25);
+            this.label9.Size = new System.Drawing.Size(82, 20);
             this.label9.TabIndex = 6;
             this.label9.Text = "Gender :";
             // 
@@ -166,7 +180,7 @@ namespace ProjrctGym
             this.label8.ForeColor = System.Drawing.Color.Black;
             this.label8.Location = new System.Drawing.Point(71, 206);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(99, 25);
+            this.label8.Size = new System.Drawing.Size(87, 20);
             this.label8.TabIndex = 5;
             this.label8.Text = "E - Mail :";
             // 
@@ -177,7 +191,7 @@ namespace ProjrctGym
             this.label7.ForeColor = System.Drawing.Color.Black;
             this.label7.Location = new System.Drawing.Point(71, 165);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(128, 25);
+            this.label7.Size = new System.Drawing.Size(111, 20);
             this.label7.TabIndex = 4;
             this.label7.Text = "Cotact No: :";
             // 
@@ -185,7 +199,7 @@ namespace ProjrctGym
             // 
             this.txtName.Location = new System.Drawing.Point(192, 125);
             this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(348, 30);
+            this.txtName.Size = new System.Drawing.Size(348, 26);
             this.txtName.TabIndex = 3;
             // 
             // label6
@@ -195,7 +209,7 @@ namespace ProjrctGym
             this.label6.ForeColor = System.Drawing.Color.Black;
             this.label6.Location = new System.Drawing.Point(71, 131);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(81, 25);
+            this.label6.Size = new System.Drawing.Size(69, 20);
             this.label6.TabIndex = 2;
             this.label6.Text = "Name :";
             // 
@@ -207,19 +221,6 @@ namespace ProjrctGym
             this.pictureBox2.Size = new System.Drawing.Size(55, 63);
             this.pictureBox2.TabIndex = 0;
             this.pictureBox2.TabStop = false;
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Enabled = false;
-            this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.Black;
-            this.label10.Location = new System.Drawing.Point(262, 71);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(174, 36);
-            this.label10.TabIndex = 14;
-            this.label10.Text = "GYMCARE";
-            this.label10.Click += new System.EventHandler(this.label10_Click);
             // 
             // registerForm
             // 
