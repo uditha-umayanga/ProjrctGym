@@ -43,14 +43,14 @@ namespace ProjrctGym
             this.label7 = new System.Windows.Forms.Label();
             this.txtName = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
+            this.label11 = new System.Windows.Forms.Label();
             this.panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // panel2
             // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(153)))), ((int)(((byte)(102)))));
+            this.panel2.BackColor = System.Drawing.Color.White;
+            this.panel2.Controls.Add(this.label11);
             this.panel2.Controls.Add(this.label10);
             this.panel2.Controls.Add(this.button4);
             this.panel2.Controls.Add(this.btnRegister);
@@ -64,9 +64,8 @@ namespace ProjrctGym
             this.panel2.Controls.Add(this.label7);
             this.panel2.Controls.Add(this.txtName);
             this.panel2.Controls.Add(this.label6);
-            this.panel2.Controls.Add(this.pictureBox2);
             this.panel2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel2.ForeColor = System.Drawing.Color.Crimson;
+            this.panel2.ForeColor = System.Drawing.Color.LavenderBlush;
             this.panel2.Location = new System.Drawing.Point(12, 12);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(704, 387);
@@ -80,16 +79,15 @@ namespace ProjrctGym
             this.label10.ForeColor = System.Drawing.Color.Black;
             this.label10.Location = new System.Drawing.Point(262, 71);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(146, 29);
+            this.label10.Size = new System.Drawing.Size(0, 29);
             this.label10.TabIndex = 14;
-            this.label10.Text = "GYMCARE";
             this.label10.Click += new System.EventHandler(this.label10_Click);
             // 
             // button4
             // 
-            this.button4.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(116)))), ((int)(((byte)(10)))));
-            this.button4.ForeColor = System.Drawing.Color.Black;
-            this.button4.Location = new System.Drawing.Point(192, 305);
+            this.button4.BackColor = System.Drawing.Color.Honeydew;
+            this.button4.ForeColor = System.Drawing.Color.Teal;
+            this.button4.Location = new System.Drawing.Point(267, 353);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(141, 31);
             this.button4.TabIndex = 13;
@@ -99,11 +97,11 @@ namespace ProjrctGym
             // 
             // btnRegister
             // 
-            this.btnRegister.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(116)))), ((int)(((byte)(10)))));
-            this.btnRegister.ForeColor = System.Drawing.Color.Black;
-            this.btnRegister.Location = new System.Drawing.Point(446, 305);
+            this.btnRegister.BackColor = System.Drawing.Color.Teal;
+            this.btnRegister.ForeColor = System.Drawing.Color.White;
+            this.btnRegister.Location = new System.Drawing.Point(267, 316);
             this.btnRegister.Name = "btnRegister";
-            this.btnRegister.Size = new System.Drawing.Size(94, 31);
+            this.btnRegister.Size = new System.Drawing.Size(148, 31);
             this.btnRegister.TabIndex = 12;
             this.btnRegister.Text = "Register";
             this.btnRegister.UseVisualStyleBackColor = false;
@@ -213,18 +211,21 @@ namespace ProjrctGym
             this.label6.TabIndex = 2;
             this.label6.Text = "Name :";
             // 
-            // pictureBox2
+            // label11
             // 
-            this.pictureBox2.Image = global::ProjrctGym.Properties.Resources.icons8_deadlift_50;
-            this.pictureBox2.Location = new System.Drawing.Point(317, 5);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(55, 63);
-            this.pictureBox2.TabIndex = 0;
-            this.pictureBox2.TabStop = false;
+            this.label11.AutoSize = true;
+            this.label11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.label11.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.Color.Teal;
+            this.label11.Location = new System.Drawing.Point(304, 11);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(124, 37);
+            this.label11.TabIndex = 15;
+            this.label11.Text = "GymCare";
             // 
             // registerForm
             // 
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
+            this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(728, 411);
             this.Controls.Add(this.panel2);
             this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(153)))), ((int)(((byte)(102)))));
@@ -232,7 +233,6 @@ namespace ProjrctGym
             this.Name = "registerForm";
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -255,7 +255,6 @@ namespace ProjrctGym
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.Button btnRegister;
         private System.Windows.Forms.RadioButton rbOther;
         private System.Windows.Forms.RadioButton rbFemale;
@@ -269,5 +268,6 @@ namespace ProjrctGym
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label11;
     }
 }
