@@ -219,7 +219,7 @@ namespace ProjrctGym
             this.label10.Size = new System.Drawing.Size(174, 36);
             this.label10.TabIndex = 14;
             this.label10.Text = "GYMCARE";
-            this.label10.Click += new System.EventHandler(this.label10_Click);
+           
             // 
             // registerForm
             // 
