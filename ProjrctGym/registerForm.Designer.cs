@@ -30,6 +30,7 @@ namespace ProjrctGym
         private void InitializeComponent()
         {
             this.panel2 = new System.Windows.Forms.Panel();
+            this.label11 = new System.Windows.Forms.Label();
             this.label10 = new System.Windows.Forms.Label();
             this.button4 = new System.Windows.Forms.Button();
             this.btnRegister = new System.Windows.Forms.Button();
@@ -43,7 +44,6 @@ namespace ProjrctGym
             this.label7 = new System.Windows.Forms.Label();
             this.txtName = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -71,6 +71,18 @@ namespace ProjrctGym
             this.panel2.Size = new System.Drawing.Size(704, 387);
             this.panel2.TabIndex = 0;
             // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label11.ForeColor = System.Drawing.Color.Teal;
+            this.label11.Location = new System.Drawing.Point(273, 13);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(122, 35);
+            this.label11.TabIndex = 15;
+            this.label11.Text = "GymCare";
+            this.label11.Click += new System.EventHandler(this.label11_Click);
+            // 
             // label10
             // 
             this.label10.AutoSize = true;
@@ -81,7 +93,6 @@ namespace ProjrctGym
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(0, 29);
             this.label10.TabIndex = 14;
-            this.label10.Click += new System.EventHandler(this.label10_Click);
             // 
             // button4
             // 
@@ -93,7 +104,6 @@ namespace ProjrctGym
             this.button4.TabIndex = 13;
             this.button4.Text = "Back to Home";
             this.button4.UseVisualStyleBackColor = false;
-            this.button4.Click += new System.EventHandler(this.button4_Click_1);
             // 
             // btnRegister
             // 
@@ -210,18 +220,6 @@ namespace ProjrctGym
             this.label6.Size = new System.Drawing.Size(69, 20);
             this.label6.TabIndex = 2;
             this.label6.Text = "Name :";
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.label11.Font = new System.Drawing.Font("Segoe UI", 15F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.Teal;
-            this.label11.Location = new System.Drawing.Point(304, 11);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(124, 37);
-            this.label11.TabIndex = 15;
-            this.label11.Text = "GymCare";
             // 
             // registerForm
             // 

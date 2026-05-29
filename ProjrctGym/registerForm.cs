@@ -52,5 +52,10 @@ namespace ProjrctGym
 
 
         }
+
+        private void label11_Click(object sender, System.EventArgs e)
+        {
+
+        }
     }
 }
