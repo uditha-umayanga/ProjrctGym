@@ -113,7 +113,7 @@ namespace ProjrctGym
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.label4.Location = new System.Drawing.Point(21, 256);
+            this.label4.Location = new System.Drawing.Point(78, 284);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(208, 20);
             this.label4.TabIndex = 24;
@@ -121,7 +121,7 @@ namespace ProjrctGym
             // 
             // txtWorkHours
             // 
-            this.txtWorkHours.Location = new System.Drawing.Point(235, 243);
+            this.txtWorkHours.Location = new System.Drawing.Point(340, 271);
             this.txtWorkHours.Multiline = true;
             this.txtWorkHours.Name = "txtWorkHours";
             this.txtWorkHours.Size = new System.Drawing.Size(271, 33);
@@ -132,19 +132,18 @@ namespace ProjrctGym
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.label1.Location = new System.Drawing.Point(39, 187);
+            this.label1.Location = new System.Drawing.Point(78, 221);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(76, 20);
             this.label1.TabIndex = 22;
             this.label1.Text = "Height :";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label3
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(51)))), ((int)(((byte)(102)))));
-            this.label3.Location = new System.Drawing.Point(36, 131);
+            this.label3.Location = new System.Drawing.Point(91, 171);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(79, 20);
             this.label3.TabIndex = 21;
@@ -173,7 +172,7 @@ namespace ProjrctGym
             // 
             // txtHeight
             // 
-            this.txtHeight.Location = new System.Drawing.Point(132, 187);
+            this.txtHeight.Location = new System.Drawing.Point(340, 221);
             this.txtHeight.Multiline = true;
             this.txtHeight.Name = "txtHeight";
             this.txtHeight.Size = new System.Drawing.Size(232, 34);
@@ -181,7 +180,7 @@ namespace ProjrctGym
             // 
             // txtWeight
             // 
-            this.txtWeight.Location = new System.Drawing.Point(132, 131);
+            this.txtWeight.Location = new System.Drawing.Point(340, 157);
             this.txtWeight.Multiline = true;
             this.txtWeight.Name = "txtWeight";
             this.txtWeight.Size = new System.Drawing.Size(208, 34);

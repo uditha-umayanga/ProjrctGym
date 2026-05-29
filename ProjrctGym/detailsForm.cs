@@ -37,23 +37,22 @@ namespace ProjrctGym
 
         private void btnWorkoutPlan_Click(object sender, EventArgs e)
         {
-           
-         
-        }
-      
-       private void btnNutritionPlan_Click(object sender, EventArgs e)
-        {
-           
+
+
+
+
+
+
         }
 
-        
+        private void btnNutritionPlan_Click(object sender, EventArgs e)
+        {
+
+
+        }
+
+
         private void SaveUserDetailsToDatabase(double weight, double height, int workHours)
-        {
-           
-           
-        }
-
-        private void label1_Click(object sender, EventArgs e)
         {
 
         }

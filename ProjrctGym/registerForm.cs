@@ -49,20 +49,7 @@ namespace ProjrctGym
             {
                 gender = "Other";
             }
-           
 
-          
-
-           
-        }
-
-        private void label10_Click(object sender, System.EventArgs e)
-        {
-
-        }
-
-        private void button4_Click_1(object sender, System.EventArgs e)
-        {
 
         }
     }

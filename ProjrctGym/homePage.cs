@@ -11,40 +11,19 @@ namespace ProjrctGym
             InitializeComponent();
         }
 
-      
+     
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if (txtUsername.Text.Trim() == "")
-            {
-                MessageBox.Show(
-                    "Please enter username",
-                    "Validation Error",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Warning);
-
-                txtUsername.Focus();
-                return;
-            }
-
-            if (txtPassword.Text.Trim() == "")
-            {
-                MessageBox.Show(
-                    "Please enter password", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-
-
-
-
-                txtPassword.Focus();
-                return;
-            }
-
            
+              
+            
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            registerForm register = new registerForm();
+            registerForm register =
+               new registerForm();
 
             register.Show();
             this.Hide();
