@@ -91,7 +91,7 @@ namespace ProjrctGym
             this.textBox7.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox7.Location = new System.Drawing.Point(74, 393);
             this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(355, 25);
+            this.textBox7.Size = new System.Drawing.Size(355, 30);
             this.textBox7.TabIndex = 13;
             // 
             // textBox6
@@ -99,7 +99,7 @@ namespace ProjrctGym
             this.textBox6.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox6.Location = new System.Drawing.Point(74, 306);
             this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(355, 25);
+            this.textBox6.Size = new System.Drawing.Size(355, 30);
             this.textBox6.TabIndex = 12;
             // 
             // textBox5
@@ -107,7 +107,7 @@ namespace ProjrctGym
             this.textBox5.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox5.Location = new System.Drawing.Point(74, 229);
             this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(355, 25);
+            this.textBox5.Size = new System.Drawing.Size(355, 30);
             this.textBox5.TabIndex = 11;
             // 
             // button3
@@ -131,7 +131,7 @@ namespace ProjrctGym
             this.label10.ForeColor = System.Drawing.Color.Black;
             this.label10.Location = new System.Drawing.Point(69, 188);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(101, 19);
+            this.label10.Size = new System.Drawing.Size(123, 23);
             this.label10.TabIndex = 6;
             this.label10.Text = "E-Mail Address";
             // 
@@ -143,7 +143,7 @@ namespace ProjrctGym
             this.label9.ForeColor = System.Drawing.Color.Black;
             this.label9.Location = new System.Drawing.Point(69, 275);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(67, 19);
+            this.label9.Size = new System.Drawing.Size(80, 23);
             this.label9.TabIndex = 5;
             this.label9.Text = "Password";
             // 
@@ -155,7 +155,7 @@ namespace ProjrctGym
             this.label8.ForeColor = System.Drawing.Color.Black;
             this.label8.Location = new System.Drawing.Point(69, 353);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(120, 19);
+            this.label8.Size = new System.Drawing.Size(146, 23);
             this.label8.TabIndex = 4;
             this.label8.Text = "Confirm Password";
             // 
@@ -167,7 +167,7 @@ namespace ProjrctGym
             this.label6.ForeColor = System.Drawing.Color.Black;
             this.label6.Location = new System.Drawing.Point(69, 111);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(70, 19);
+            this.label6.Size = new System.Drawing.Size(87, 23);
             this.label6.TabIndex = 2;
             this.label6.Text = "Full Name";
             // 
@@ -176,7 +176,7 @@ namespace ProjrctGym
             this.textBox4.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox4.Location = new System.Drawing.Point(74, 142);
             this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(355, 25);
+            this.textBox4.Size = new System.Drawing.Size(355, 30);
             this.textBox4.TabIndex = 1;
             // 
             // Register
@@ -187,7 +187,7 @@ namespace ProjrctGym
             this.Register.ForeColor = System.Drawing.Color.Teal;
             this.Register.Location = new System.Drawing.Point(55, 32);
             this.Register.Name = "Register";
-            this.Register.Size = new System.Drawing.Size(123, 37);
+            this.Register.Size = new System.Drawing.Size(150, 46);
             this.Register.TabIndex = 0;
             this.Register.Text = "Register";
             // 
@@ -196,9 +196,9 @@ namespace ProjrctGym
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 34F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.Teal;
-            this.label7.Location = new System.Drawing.Point(139, 62);
+            this.label7.Location = new System.Drawing.Point(137, 22);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(232, 98);
+            this.label7.Size = new System.Drawing.Size(296, 98);
             this.label7.TabIndex = 1;
             this.label7.Text = "GymCare";
             // 
@@ -206,7 +206,7 @@ namespace ProjrctGym
             // 
             this.fdf.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.fdf.ForeColor = System.Drawing.Color.Gray;
-            this.fdf.Location = new System.Drawing.Point(89, 141);
+            this.fdf.Location = new System.Drawing.Point(123, 94);
             this.fdf.Name = "fdf";
             this.fdf.Size = new System.Drawing.Size(310, 40);
             this.fdf.TabIndex = 3;
@@ -232,9 +232,9 @@ namespace ProjrctGym
             this.label12.BackColor = System.Drawing.Color.Transparent;
             this.label12.Font = new System.Drawing.Font("Segoe UI", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.Teal;
-            this.label12.Location = new System.Drawing.Point(161, 446);
+            this.label12.Location = new System.Drawing.Point(150, 421);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(176, 74);
+            this.label12.Size = new System.Drawing.Size(238, 74);
             this.label12.TabIndex = 8;
             this.label12.Text = "AdminUser";
             this.label12.Click += new System.EventHandler(this.label12_Click);
