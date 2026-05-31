@@ -48,12 +48,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+<<<<<<< HEAD:ProjrctGym/ProjrctGym.csproj
+    <Compile Include="DBConnection.cs" />
+=======
     <Compile Include="Dashboard.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Dashboard.Designer.cs">
       <DependentUpon>Dashboard.cs</DependentUpon>
     </Compile>
+>>>>>>> main:ProjrctGym/ProjectGym.csproj
     <Compile Include="detailsForm.cs">
       <SubType>Form</SubType>
     </Compile>

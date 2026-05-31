@@ -23,7 +23,7 @@ namespace ProjrctGym
         private void button4_Click(object sender, System.EventArgs e)
         {
             this.Close();
-            LoginForm back = new LoginForm();
+            homePage back = new homePage();
             back.Show();
         }
 
@@ -109,6 +109,62 @@ namespace ProjrctGym
 
         private void registerForm_Load(object sender, EventArgs e)
         {
+
+        }
+        //Back to home page
+        private void button4_Click_1(object sender, EventArgs e)
+        {
+            homePage home =
+               new homePage();
+
+            home.Show();
+            this.Hide();
+        }
+
+        private void button3_Click_1(object sender, EventArgs e)
+        {
+            if (textBox4.Text.Trim() == "" || textBox5.Text.Trim() == "" || textBox6.Text.Trim() == "")
+            {
+                MessageBox.Show("Please fill all the details!", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+            string query = "INSERT INTO User_Details (full_name, email_address, password_hash) VALUES (@name, @email, @password)";
+
+
+            try
+            {
+                
+                DBConnection db = new DBConnection();
+
+
+                using (SqlConnection con = db.getDBConnection())
+                {
+                    using (SqlCommand cmd = new SqlCommand(query, con))
+                    {
+                        // 3. Form eke thiyena data tika Parameters walata denawa
+                        cmd.Parameters.AddWithValue("@name", textBox4.Text.Trim());
+                        cmd.Parameters.AddWithValue("@email", textBox5.Text.Trim());
+                        cmd.Parameters.AddWithValue("@password", textBox6.Text.Trim());
+
+                        con.Open();
+
+                        // 4. Data tika table ekata save wenne me line eken!
+                        cmd.ExecuteNonQuery();
+
+                        MessageBox.Show("Registered Successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+
+                        // 5. Success unata passe details form ekata yanawa
+                        detailsForm details = new detailsForm();
+                        details.Show();
+                        this.Hide();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                // If something goes wrong, this will tell you exactly what the error is
+                MessageBox.Show("Connection Failed: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
 
         }
     }  }
