@@ -1,0 +1,33 @@
+# ===============
+# Build Outputs
+# ===============
+bin/
+obj/
+
+# ===============
+# Visual Studio / IDE Files
+# ===============
+.vs/
+.vscode/
+*.user
+*.suo
+
+# ===============
+# Packages / Dependencies
+# ===============
+node_modules/
+packages/
+
+# ===============
+# Database & Logs
+# ===============
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# ===============
+# Secrets & Environments
+# ===============
+.env
+appsettings.Development.json
