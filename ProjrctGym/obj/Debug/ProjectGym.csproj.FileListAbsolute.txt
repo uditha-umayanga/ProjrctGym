@@ -1,0 +1,11 @@
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csprojAssemblyReference.cache
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkoutForm.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.LoginForm.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Nutrition.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
+F:\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.GenerateResource.cache
