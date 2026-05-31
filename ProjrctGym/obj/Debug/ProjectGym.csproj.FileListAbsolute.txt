@@ -26,3 +26,6 @@ E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.GenerateRe
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.CoreCompileInputs.cache
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
+
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.AssemblyReference.cache
+
