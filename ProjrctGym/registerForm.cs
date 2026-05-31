@@ -85,7 +85,7 @@ namespace ProjrctGym
                     gp.AddArc(0, this.Height - borderRadius, borderRadius, borderRadius, 90, 90);
 
                     gp.CloseAllFigures();
-
+                    //check
                     // This is the line that cuts the actual image into the round shape
                     this.Region = new Region(gp);
                 }
