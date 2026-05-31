@@ -111,16 +111,7 @@ namespace ProjrctGym
         {
 
         }
-        //Back to home page
-        private void button4_Click_1(object sender, EventArgs e)
-        {
-            homePage home =
-               new homePage();
-
-            home.Show();
-            this.Hide();
-        }
-
+       
         private void button3_Click_1(object sender, EventArgs e)
         {
             
@@ -171,6 +162,15 @@ namespace ProjrctGym
                 // If something goes wrong, this will tell you exactly what the error is
                 MessageBox.Show("Connection Failed: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        }
+        // back to home page
+        private void button4_Click_2(object sender, EventArgs e)
+        {
+            homePage home =
+               new homePage();
+
+            home.Show();
+            this.Hide();
         }
     }  }
         

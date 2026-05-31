@@ -84,7 +84,11 @@ namespace ProjrctGym
             this.button4.TabIndex = 14;
             this.button4.Text = "Back To Home";
             this.button4.UseVisualStyleBackColor = false;
+
             this.button4.Click += new System.EventHandler(this.button4_Click_1);
+
+            this.button4.Click += new System.EventHandler(this.button4_Click_2);
+
             // 
             // textBox7
             // 
@@ -121,7 +125,11 @@ namespace ProjrctGym
             this.button3.TabIndex = 10;
             this.button3.Text = "Sign Up";
             this.button3.UseVisualStyleBackColor = false;
+
             this.button3.Click += new System.EventHandler(this.button3_Click_1);
+
+            this.button3.Click += new System.EventHandler(this.button3_Click_2);
+
             // 
             // label10
             // 
@@ -196,9 +204,15 @@ namespace ProjrctGym
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 34F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.Teal;
+
             this.label7.Location = new System.Drawing.Point(137, 22);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(296, 98);
+
+            this.label7.Location = new System.Drawing.Point(99, 51);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(333, 98);
+
             this.label7.TabIndex = 1;
             this.label7.Text = "GymCare";
             // 
@@ -206,9 +220,15 @@ namespace ProjrctGym
             // 
             this.fdf.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.fdf.ForeColor = System.Drawing.Color.Gray;
+
             this.fdf.Location = new System.Drawing.Point(123, 94);
             this.fdf.Name = "fdf";
             this.fdf.Size = new System.Drawing.Size(310, 40);
+
+            this.fdf.Location = new System.Drawing.Point(53, 136);
+            this.fdf.Name = "fdf";
+            this.fdf.Size = new System.Drawing.Size(422, 40);
+
             this.fdf.TabIndex = 3;
             this.fdf.Text = "Transform Your Body, Transform Your Life\"\n";
             this.fdf.Click += new System.EventHandler(this.fdf_Click);
