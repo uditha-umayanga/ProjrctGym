@@ -31,7 +31,7 @@ namespace ProjrctGym
         private void button3_Click(object sender, EventArgs e)
         {
             this.Close();
-            homePage back = new homePage();
+            LoginForm back = new LoginForm();
             back.Show();
         }
 
