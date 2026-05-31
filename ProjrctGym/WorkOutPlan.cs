@@ -21,7 +21,7 @@ namespace ProjrctGym
         {
 
             this.Close();
-            homePage back = new homePage();
+            LoginForm back = new LoginForm();
             back.Show();
         }
 

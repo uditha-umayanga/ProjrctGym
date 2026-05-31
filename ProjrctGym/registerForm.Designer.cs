@@ -78,17 +78,18 @@ namespace ProjrctGym
             this.button4.BackColor = System.Drawing.Color.White;
             this.button4.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button4.ForeColor = System.Drawing.Color.Teal;
-            this.button4.Location = new System.Drawing.Point(62, 506);
+            this.button4.Location = new System.Drawing.Point(102, 518);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(294, 49);
             this.button4.TabIndex = 14;
             this.button4.Text = "Back To Home";
             this.button4.UseVisualStyleBackColor = false;
+            this.button4.Click += new System.EventHandler(this.button4_Click_1);
             // 
             // textBox7
             // 
             this.textBox7.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox7.Location = new System.Drawing.Point(41, 393);
+            this.textBox7.Location = new System.Drawing.Point(74, 393);
             this.textBox7.Name = "textBox7";
             this.textBox7.Size = new System.Drawing.Size(355, 34);
             this.textBox7.TabIndex = 13;
@@ -96,7 +97,7 @@ namespace ProjrctGym
             // textBox6
             // 
             this.textBox6.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox6.Location = new System.Drawing.Point(41, 306);
+            this.textBox6.Location = new System.Drawing.Point(74, 306);
             this.textBox6.Name = "textBox6";
             this.textBox6.Size = new System.Drawing.Size(355, 34);
             this.textBox6.TabIndex = 12;
@@ -104,7 +105,7 @@ namespace ProjrctGym
             // textBox5
             // 
             this.textBox5.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox5.Location = new System.Drawing.Point(41, 229);
+            this.textBox5.Location = new System.Drawing.Point(74, 229);
             this.textBox5.Name = "textBox5";
             this.textBox5.Size = new System.Drawing.Size(355, 34);
             this.textBox5.TabIndex = 11;
@@ -114,12 +115,13 @@ namespace ProjrctGym
             this.button3.BackColor = System.Drawing.Color.Teal;
             this.button3.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.button3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.Location = new System.Drawing.Point(62, 451);
+            this.button3.Location = new System.Drawing.Point(102, 463);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(294, 49);
             this.button3.TabIndex = 10;
             this.button3.Text = "Sign Up";
             this.button3.UseVisualStyleBackColor = false;
+            this.button3.Click += new System.EventHandler(this.button3_Click_1);
             // 
             // label10
             // 
@@ -127,7 +129,7 @@ namespace ProjrctGym
             this.label10.BackColor = System.Drawing.Color.White;
             this.label10.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label10.ForeColor = System.Drawing.Color.Black;
-            this.label10.Location = new System.Drawing.Point(36, 188);
+            this.label10.Location = new System.Drawing.Point(69, 188);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(143, 28);
             this.label10.TabIndex = 6;
@@ -139,7 +141,7 @@ namespace ProjrctGym
             this.label9.BackColor = System.Drawing.Color.White;
             this.label9.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label9.ForeColor = System.Drawing.Color.Black;
-            this.label9.Location = new System.Drawing.Point(36, 275);
+            this.label9.Location = new System.Drawing.Point(69, 275);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(93, 28);
             this.label9.TabIndex = 5;
@@ -151,7 +153,7 @@ namespace ProjrctGym
             this.label8.BackColor = System.Drawing.Color.White;
             this.label8.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.Black;
-            this.label8.Location = new System.Drawing.Point(36, 353);
+            this.label8.Location = new System.Drawing.Point(69, 353);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(168, 28);
             this.label8.TabIndex = 4;
@@ -163,7 +165,7 @@ namespace ProjrctGym
             this.label6.BackColor = System.Drawing.Color.White;
             this.label6.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.ForeColor = System.Drawing.Color.Black;
-            this.label6.Location = new System.Drawing.Point(36, 111);
+            this.label6.Location = new System.Drawing.Point(69, 111);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(100, 28);
             this.label6.TabIndex = 2;
@@ -172,7 +174,7 @@ namespace ProjrctGym
             // textBox4
             // 
             this.textBox4.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox4.Location = new System.Drawing.Point(41, 142);
+            this.textBox4.Location = new System.Drawing.Point(74, 142);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(355, 34);
             this.textBox4.TabIndex = 1;
@@ -183,7 +185,7 @@ namespace ProjrctGym
             this.Register.BackColor = System.Drawing.Color.White;
             this.Register.Font = new System.Drawing.Font("Segoe UI", 20F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Register.ForeColor = System.Drawing.Color.Teal;
-            this.Register.Location = new System.Drawing.Point(32, 25);
+            this.Register.Location = new System.Drawing.Point(55, 32);
             this.Register.Name = "Register";
             this.Register.Size = new System.Drawing.Size(178, 54);
             this.Register.TabIndex = 0;
@@ -194,9 +196,9 @@ namespace ProjrctGym
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 34F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.Teal;
-            this.label7.Location = new System.Drawing.Point(99, 51);
+            this.label7.Location = new System.Drawing.Point(64, 2);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(333, 98);
+            this.label7.Size = new System.Drawing.Size(369, 98);
             this.label7.TabIndex = 1;
             this.label7.Text = "GymCare";
             // 
@@ -204,9 +206,9 @@ namespace ProjrctGym
             // 
             this.fdf.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.fdf.ForeColor = System.Drawing.Color.Gray;
-            this.fdf.Location = new System.Drawing.Point(53, 136);
+            this.fdf.Location = new System.Drawing.Point(24, 99);
             this.fdf.Name = "fdf";
-            this.fdf.Size = new System.Drawing.Size(422, 40);
+            this.fdf.Size = new System.Drawing.Size(567, 40);
             this.fdf.TabIndex = 3;
             this.fdf.Text = "Transform Your Body, Transform Your Life\"\n";
             this.fdf.Click += new System.EventHandler(this.fdf_Click);
@@ -217,7 +219,7 @@ namespace ProjrctGym
             this.pictureBox2.ErrorImage = null;
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
             this.pictureBox2.InitialImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.InitialImage")));
-            this.pictureBox2.Location = new System.Drawing.Point(135, 199);
+            this.pictureBox2.Location = new System.Drawing.Point(150, 218);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(196, 200);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -230,28 +232,29 @@ namespace ProjrctGym
             this.label12.BackColor = System.Drawing.Color.Transparent;
             this.label12.Font = new System.Drawing.Font("Segoe UI", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.Teal;
-            this.label12.Location = new System.Drawing.Point(125, 426);
+            this.label12.Location = new System.Drawing.Point(150, 421);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(269, 74);
+            this.label12.Size = new System.Drawing.Size(238, 74);
             this.label12.TabIndex = 8;
             this.label12.Text = "AdminUser";
             this.label12.Click += new System.EventHandler(this.label12_Click);
             // 
             // panel3
             // 
+            this.panel3.BackColor = System.Drawing.Color.White;
             this.panel3.Controls.Add(this.fdf);
             this.panel3.Controls.Add(this.pictureBox2);
             this.panel3.Controls.Add(this.label7);
             this.panel3.Controls.Add(this.label12);
             this.panel3.Location = new System.Drawing.Point(548, 12);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(489, 512);
+            this.panel3.Size = new System.Drawing.Size(489, 603);
             this.panel3.TabIndex = 1;
             // 
             // registerForm
             // 
             this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.ClientSize = new System.Drawing.Size(1097, 623);
+            this.ClientSize = new System.Drawing.Size(1058, 645);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
             this.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));

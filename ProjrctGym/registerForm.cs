@@ -23,7 +23,7 @@ namespace ProjrctGym
         private void button4_Click(object sender, System.EventArgs e)
         {
             this.Close();
-            homePage back = new homePage();
+            LoginForm back = new LoginForm();
             back.Show();
         }
 
@@ -108,6 +108,20 @@ namespace ProjrctGym
         }
 
         private void registerForm_Load(object sender, EventArgs e)
+        {
+
+        }
+        //Back to home page
+        private void button4_Click_1(object sender, EventArgs e)
+        {
+            homePage home =
+               new homePage();
+
+            home.Show();
+            this.Hide();
+        }
+
+        private void button3_Click_1(object sender, EventArgs e)
         {
 
         }
