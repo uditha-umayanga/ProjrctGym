@@ -123,6 +123,12 @@ namespace ProjrctGym
 
         private void button3_Click_1(object sender, EventArgs e)
         {
+            
+
+        }
+
+        private void button3_Click_2(object sender, EventArgs e)
+        {
             if (textBox4.Text.Trim() == "" || textBox5.Text.Trim() == "" || textBox6.Text.Trim() == "")
             {
                 MessageBox.Show("Please fill all the details!", "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -133,7 +139,7 @@ namespace ProjrctGym
 
             try
             {
-                
+
                 DBConnection db = new DBConnection();
 
 
@@ -165,7 +171,6 @@ namespace ProjrctGym
                 // If something goes wrong, this will tell you exactly what the error is
                 MessageBox.Show("Connection Failed: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-
         }
     }  }
         
