@@ -21,5 +21,14 @@ namespace ProjrctGym
         {
 
         }
+
+        private void button2_Click_1(object sender, EventArgs e)
+        {
+            registerForm register =
+               new registerForm();
+
+            register.Show();
+            this.Hide();
+        }
     }
 }
