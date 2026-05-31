@@ -9,3 +9,14 @@ F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
 F:\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.GenerateResource.cache
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csprojAssemblyReference.cache
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkoutForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.LoginForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Nutrition.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.GenerateResource.cache
