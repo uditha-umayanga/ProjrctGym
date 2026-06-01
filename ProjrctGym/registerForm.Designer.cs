@@ -85,7 +85,6 @@ namespace ProjrctGym
             this.button4.Text = "Back To Home";
             this.button4.UseVisualStyleBackColor = false;
 
-            this.button4.Click += new System.EventHandler(this.button4_Click_1);
 
             this.button4.Click += new System.EventHandler(this.button4_Click_2);
 
