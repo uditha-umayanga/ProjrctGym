@@ -77,7 +77,7 @@ namespace ProjrctGym
                                 MessageBoxIcon.Information);
 
                             detailsForm details =
-                                new detailsForm();
+                                new detailsForm(txtUsername.Text.Trim());
 
                             details.Show();
                             this.Hide();

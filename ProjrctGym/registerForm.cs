@@ -151,7 +151,7 @@ namespace ProjrctGym
                         MessageBox.Show("Registered Successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                         // 5. Success unata passe details form ekata yanawa
-                        detailsForm details = new detailsForm();
+                        detailsForm details = new detailsForm(textBox4.Text.Trim());
                         details.Show();
                         this.Hide();
                     }

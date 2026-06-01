@@ -1,5 +1,0 @@
-SELECT TOP (1000) [id]
-      ,[Weight]
-      ,[Height]
-      ,[Work_hours]
-  FROM [GymCareDB].[dbo].[userDetails]
