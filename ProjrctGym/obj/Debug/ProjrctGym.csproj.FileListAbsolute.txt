@@ -26,3 +26,6 @@ D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csproj.CoreComp
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csprojAssemblyReference.cache
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Feedback_Form.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.nutrition.resources
