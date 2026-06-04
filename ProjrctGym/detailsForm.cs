@@ -124,7 +124,7 @@ namespace ProjrctGym
                         // ඊළඟට යන්න ඕන Form එකක් තියෙනවා නම් මෙතනින් ඒක Open කරන්න (උදා: Dashboard එක)
                         Dashboard dashboardPage = new Dashboard();
                         this.Hide();
-
+                        dashboardPage.Show();
 
                         }
                     }
