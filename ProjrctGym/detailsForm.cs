@@ -106,7 +106,7 @@ namespace ProjrctGym
                         {
                           
 
-                            // මෙතන "Current_User" වෙනුවට Login වෙලා ඉන්න කෙනාගේ නම පාස් කරන්න ඕනේ
+                            //to connect with login user
                             cmd.Parameters.AddWithValue("@username", loggedInUser);
 
                             cmd.Parameters.AddWithValue("@weight", textBox4.Text.Trim());
@@ -115,13 +115,10 @@ namespace ProjrctGym
                             cmd.Parameters.AddWithValue("@gender", comboBox2.Text.Trim());
 
                             con.Open();
-
-                            // 4. Data tika table ekata save wenne me line eken!
                             cmd.ExecuteNonQuery();
 
                             MessageBox.Show("Details Saved Successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                        // ඊළඟට යන්න ඕන Form එකක් තියෙනවා නම් මෙතනින් ඒක Open කරන්න (උදා: Dashboard එක)
                         Dashboard dashboardPage = new Dashboard();
                         this.Hide();
                         dashboardPage.Show();
@@ -131,7 +128,6 @@ namespace ProjrctGym
                 }
                 catch (Exception ex)
                 {
-                    // If something goes wrong, this will tell you exactly what the error is
                     MessageBox.Show("Connection Failed: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
         }

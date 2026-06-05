@@ -45,17 +45,14 @@ namespace ProjrctGym
 
         private void button1_Click_1(object sender, EventArgs e)
         {
-            // Validation tika uda thiyenawa...
-
-            // Query eka liyanna (Oyaage database eke table ekatai columns walatai hariyanna wenas karanna)
+            // Query for select data from User_Details table
             string query = "SELECT COUNT(*) FROM User_Details WHERE full_name=@name AND password_hash=@password";
 
             try
             {
-                // 1. Api kalin hadapu class eken object ekak hadagannawa
+                // connect GumCareDB
                 DBConnection db = new DBConnection();
 
-                // 2. Class eken connection eka gannawa
                 using (SqlConnection con = db.getDBConnection())
                 {
                     using (SqlCommand cmd = new SqlCommand(query, con))
@@ -63,7 +60,6 @@ namespace ProjrctGym
                         cmd.Parameters.AddWithValue("@name", txtUsername.Text.Trim());
                         cmd.Parameters.AddWithValue("@password", txtPassword.Text.Trim());
 
-                        // Connection eka open karanawa
                         con.Open();
 
                         int userCount = (int)cmd.ExecuteScalar();
@@ -76,11 +72,9 @@ namespace ProjrctGym
                                 MessageBoxButtons.OK,
                                 MessageBoxIcon.Information);
 
-                            detailsForm details =
-                                new detailsForm(txtUsername.Text.Trim());
-
-                            details.Show();
+                            Dashboard dashboardPage = new Dashboard();
                             this.Hide();
+                            dashboardPage.Show();
                         }
                         else
                         {

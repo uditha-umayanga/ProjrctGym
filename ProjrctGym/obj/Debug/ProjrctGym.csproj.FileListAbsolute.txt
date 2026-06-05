@@ -29,3 +29,6 @@ D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.csprojAssemblyR
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Feedback_Form.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.nutrition.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Feedback_Form.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.nutrition.resources
