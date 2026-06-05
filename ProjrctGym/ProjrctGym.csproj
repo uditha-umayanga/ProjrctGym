@@ -93,6 +93,24 @@
     <Compile Include="registerForm.Designer.cs">
       <DependentUpon>registerForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="UC_feedback.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_feedback.Designer.cs">
+      <DependentUpon>UC_feedback.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_nutrition.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_nutrition.Designer.cs">
+      <DependentUpon>UC_nutrition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UC_workout.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_workout.Designer.cs">
+      <DependentUpon>UC_workout.cs</DependentUpon>
+    </Compile>
     <Compile Include="WorkOutPlan.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -129,6 +147,15 @@
     </Compile>
     <EmbeddedResource Include="registerForm.resx">
       <DependentUpon>registerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_feedback.resx">
+      <DependentUpon>UC_feedback.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_nutrition.resx">
+      <DependentUpon>UC_nutrition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_workout.resx">
+      <DependentUpon>UC_workout.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="WorkOutPlan.resx">
       <DependentUpon>WorkOutPlan.cs</DependentUpon>

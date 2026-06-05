@@ -32,3 +32,6 @@ E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.nutrition.resourc
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Feedback_Form.resources
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.nutrition.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_workout.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_feedback.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_nutrition.resources

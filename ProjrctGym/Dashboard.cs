@@ -16,27 +16,40 @@ namespace ProjrctGym
         {
             InitializeComponent();
         }
+        //Add User Control 
+        private void addUserControl(UserControl uc)
+        {
+            uc.Dock = DockStyle.Fill; // User control eka panel eke size ekata fit karanawa
+            panel3.Controls.Clear(); // Kalin thiyena view eka ain karanawa
+            panel3.Controls.Add(uc); // Aluth view eka add karanawa
+            uc.BringToFront();
+        }
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
             // switching workout form  when clicking workout icon
-            WorkOutPlan workOut = new WorkOutPlan();
-            this.Hide();
-          
+            UC_workout dashboard = new UC_workout();
+            addUserControl(dashboard);
+
         }
 
         private void pictureBox5_Click(object sender, EventArgs e)
         {
             // switching nutrition form  when clicking nutrition icon
-            NutritionForm nutrition = new NutritionForm();
-            this.Hide();
+            UC_nutrition nutrition = new UC_nutrition();
+            addUserControl(nutrition);
         }
 
         private void Feedback_Click(object sender, EventArgs e)
         {
             // switching feedback form form  when clicking feedback icon
-            Feedback_Form feedback = new Feedback_Form();
-            this.Hide();
+            UC_feedback feedback = new UC_feedback();
+            addUserControl(feedback);
+        }
+
+        private void panel3_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }
