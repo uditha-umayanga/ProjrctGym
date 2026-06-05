@@ -105,6 +105,12 @@
     <Compile Include="UC_nutrition.Designer.cs">
       <DependentUpon>UC_nutrition.cs</DependentUpon>
     </Compile>
+    <Compile Include="UC_profile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UC_profile.Designer.cs">
+      <DependentUpon>UC_profile.cs</DependentUpon>
+    </Compile>
     <Compile Include="UC_workout.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -153,6 +159,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="UC_nutrition.resx">
       <DependentUpon>UC_nutrition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UC_profile.resx">
+      <DependentUpon>UC_profile.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="UC_workout.resx">
       <DependentUpon>UC_workout.cs</DependentUpon>

@@ -51,5 +51,11 @@ namespace ProjrctGym
         {
 
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            UC_profile profile = new UC_profile();
+            addUserControl(profile);
+        }
     }
 }
