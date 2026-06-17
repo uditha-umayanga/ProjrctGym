@@ -55,7 +55,7 @@ namespace ProjrctGym
                 {
                     using (SqlCommand cmd = new SqlCommand(query, con))
                     {
-                        // @Username පැරාමීටර් එකට ලොග් වුණු යූසර්ව ආදේශ කරනවා
+                        
                         cmd.Parameters.AddWithValue("@Username", currentUsername);
 
                         using (SqlDataAdapter da = new SqlDataAdapter(cmd))
@@ -63,8 +63,8 @@ namespace ProjrctGym
                             DataTable dt = new DataTable();
                             da.Fill(dt);
 
-                            // 4. GridView එකට ඩේටා ටේබල් එක බයින්ඩ් කරනවා
-                            // 💡 ඔයාගේ ඩිසයින් එකේ තියෙන Grid එකේ නම dataGridView1 නිසා ඒක එහෙම්ම තිබ්බා
+                          
+                           
                             dataGridView1.DataSource = dt;
                         }
                     }
