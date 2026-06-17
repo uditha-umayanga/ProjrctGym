@@ -24,7 +24,7 @@ namespace ProjrctGym
             loggedInUser = username;
 
             
-            lblTitle.Text = "Dashboard - " + loggedInUser;
+            lblTitle.Text = "Hello , " + loggedInUser + "  Let's make today count";
         }
 
         
@@ -83,6 +83,21 @@ namespace ProjrctGym
 
             home.Show();
             this.Hide();
+        }
+
+        private void pictureBox6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblTitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }
