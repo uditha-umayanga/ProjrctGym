@@ -138,5 +138,10 @@ namespace ProjrctGym
                 dgvNutrition.AllowUserToAddRows = false;
             }
         }
+
+        private void lblSummary_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

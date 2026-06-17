@@ -7,14 +7,51 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient; 
 
 namespace ProjrctGym
 {
     public partial class UC_workout : UserControl
     {
+        
+        private string connectionString = @"Data Source=localhost;Initial Catalog=GymCareDB;Integrated Security=True";
+
         public UC_workout()
         {
             InitializeComponent();
+        }
+
+        private void UC_workout_Load(object sender, EventArgs e)
+        {
+            LoadWorkoutData();
+        }
+
+        private void LoadWorkoutData()
+        {
+           
+            string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises";
+
+            using (SqlConnection connection = new SqlConnection(connectionString))
+            {
+                try
+                {
+                    connection.Open();
+
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(query, connection))
+                    {
+                        DataTable dataTable = new DataTable();
+                        adapter.Fill(dataTable);
+
+                       
+                        dataGridView1.DataSource = dataTable;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    
+                    MessageBox.Show("Database Error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
         }
     }
 }
