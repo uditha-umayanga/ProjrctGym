@@ -142,5 +142,15 @@ namespace ProjrctGym
         {
 
         }
+
+        private void cmbIntensity_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblIntensity_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
