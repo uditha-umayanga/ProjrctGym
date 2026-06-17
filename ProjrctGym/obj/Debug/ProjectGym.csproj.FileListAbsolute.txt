@@ -15,10 +15,6 @@ E:\programing works\ProjrctGym\ProjrctGym\bin\Debug\ProjrctGym.pdb
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Dashboard.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.detailsForm.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.homePage.resources
-E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkoutForm.resources
-E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.LoginForm.resources
-E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Nutrition.resources
-E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.NutritionForm.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Properties.Resources.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.registerForm.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.WorkOutPlan.resources
@@ -45,3 +41,9 @@ D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.Generate
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjectGym.csproj.CoreCompileInputs.cache
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.exe
 D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.pdb
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.Feedback_Form.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_feedback.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_nutrition.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_profile.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_workout.resources
+E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.LoginForm.resources
