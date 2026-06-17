@@ -7,3 +7,6 @@ bin/
 obj/
 .vs/ProjrctGym/v15/Server/sqlite3/storage.ide-shm
 .vs/ProjrctGym/v15/Server/sqlite3/storage.ide-wal
+.vs/ProjrctGym/v15/Server/sqlite3/storage.ide-shm
+.vs/ProjrctGym/v15/Server/sqlite3/storage.ide-wal
+.vs/ProjrctGym/v15/Server/sqlite3/storage.ide-wal
