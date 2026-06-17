@@ -44,12 +44,12 @@ namespace ProjrctGym
             this.Register = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
             this.fdf = new System.Windows.Forms.Label();
-            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.label12 = new System.Windows.Forms.Label();
             this.panel3 = new System.Windows.Forms.Panel();
+            this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.panel2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.panel3.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // panel2
@@ -84,6 +84,7 @@ namespace ProjrctGym
             this.button4.TabIndex = 14;
             this.button4.Text = "Back To Home";
             this.button4.UseVisualStyleBackColor = false;
+            this.button4.Click += new System.EventHandler(this.button4_Click_2);
             // 
             // textBox7
             // 
@@ -120,12 +121,8 @@ namespace ProjrctGym
             this.button3.TabIndex = 10;
             this.button3.Text = "Sign Up";
             this.button3.UseVisualStyleBackColor = false;
-
-
-            this.button3.Click += new System.EventHandler(this.button3_Click_1);
-
             this.button3.Click += new System.EventHandler(this.button3_Click_2);
-
+            // 
             // label10
             // 
             this.label10.AutoSize = true;
@@ -199,28 +196,9 @@ namespace ProjrctGym
             this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 34F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.Teal;
-
-
-            this.label7.Location = new System.Drawing.Point(64, 2);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(369, 98);
-
-            this.label7.Location = new System.Drawing.Point(137, 22);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(296, 98);
-
             this.label7.Location = new System.Drawing.Point(99, 51);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(333, 98);
-
-            this.label7.Location = new System.Drawing.Point(137, 22);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(296, 98);
-
-            this.label7.Location = new System.Drawing.Point(99, 51);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(333, 98);
-
             this.label7.TabIndex = 1;
             this.label7.Text = "GymCare";
             // 
@@ -228,54 +206,19 @@ namespace ProjrctGym
             // 
             this.fdf.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.fdf.ForeColor = System.Drawing.Color.Gray;
-
-
-            this.fdf.Location = new System.Drawing.Point(24, 99);
-            this.fdf.Name = "fdf";
-            this.fdf.Size = new System.Drawing.Size(567, 40);
-
-            this.fdf.Location = new System.Drawing.Point(123, 94);
-            this.fdf.Name = "fdf";
-            this.fdf.Size = new System.Drawing.Size(310, 40);
-
             this.fdf.Location = new System.Drawing.Point(53, 136);
             this.fdf.Name = "fdf";
             this.fdf.Size = new System.Drawing.Size(422, 40);
-        
-
-
-            this.fdf.Location = new System.Drawing.Point(123, 94);
-            this.fdf.Name = "fdf";
-            this.fdf.Size = new System.Drawing.Size(310, 40);
-
-            this.fdf.Location = new System.Drawing.Point(53, 136);
-            this.fdf.Name = "fdf";
-            this.fdf.Size = new System.Drawing.Size(422, 40);
-
             this.fdf.TabIndex = 3;
             this.fdf.Text = "Transform Your Body, Transform Your Life\"\n";
             this.fdf.Click += new System.EventHandler(this.fdf_Click);
-            // 
-            // pictureBox2
-            // 
-            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.pictureBox2.ErrorImage = null;
-            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.InitialImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.InitialImage")));
-            this.pictureBox2.Location = new System.Drawing.Point(135, 199);
-            this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(196, 200);
-            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox2.TabIndex = 5;
-            this.pictureBox2.TabStop = false;
-            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click_1);
             // 
             // label12
             // 
             this.label12.BackColor = System.Drawing.Color.Transparent;
             this.label12.Font = new System.Drawing.Font("Segoe UI", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label12.ForeColor = System.Drawing.Color.Teal;
-            this.label12.Location = new System.Drawing.Point(125, 426);
+            this.label12.Location = new System.Drawing.Point(127, 438);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(269, 74);
             this.label12.TabIndex = 8;
@@ -293,6 +236,20 @@ namespace ProjrctGym
             this.panel3.Size = new System.Drawing.Size(489, 512);
             this.panel3.TabIndex = 1;
             // 
+            // pictureBox2
+            // 
+            this.pictureBox2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+            this.pictureBox2.ErrorImage = null;
+            this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
+            this.pictureBox2.InitialImage = ((System.Drawing.Image)(resources.GetObject("pictureBox2.InitialImage")));
+            this.pictureBox2.Location = new System.Drawing.Point(150, 218);
+            this.pictureBox2.Name = "pictureBox2";
+            this.pictureBox2.Size = new System.Drawing.Size(196, 200);
+            this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox2.TabIndex = 5;
+            this.pictureBox2.TabStop = false;
+            this.pictureBox2.Click += new System.EventHandler(this.pictureBox2_Click_1);
+            // 
             // registerForm
             // 
             this.BackColor = System.Drawing.Color.WhiteSmoke;
@@ -308,8 +265,8 @@ namespace ProjrctGym
             this.Load += new System.EventHandler(this.registerForm_Load);
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.panel3.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }

@@ -46,11 +46,11 @@
             // dataGridView1
             // 
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(125, 125);
+            this.dataGridView1.Location = new System.Drawing.Point(229, 130);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(626, 280);
+            this.dataGridView1.Size = new System.Drawing.Size(585, 314);
             this.dataGridView1.TabIndex = 1;
             // 
             // UC_workout
@@ -59,9 +59,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.label1);
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "UC_workout";
-            this.Size = new System.Drawing.Size(949, 482);
+            this.Size = new System.Drawing.Size(1011, 527);
             this.Load += new System.EventHandler(this.UC_workout_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
