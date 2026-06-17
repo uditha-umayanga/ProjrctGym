@@ -6,39 +6,34 @@ namespace ProjrctGym
 {
     public partial class homePage : Form
     {
+        // 🎯 1. ලොග් වුණු යූසර්ව මතක තියාගන්න Static Variable එක මෙතන හැදුවා
+        public static string LoggedInUser = "";
+
         public homePage()
         {
             InitializeComponent();
         }
 
-     
-
         private void button1_Click(object sender, EventArgs e)
         {
-           
-              
-            
+            // හිස්ව තබන්න
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            registerForm register =
-               new registerForm();
-
+            registerForm register = new registerForm();
             register.Show();
             this.Hide();
         }
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
         {
-
+            // හිස්ව තබන්න
         }
 
         private void button2_Click_1(object sender, EventArgs e)
         {
-            registerForm register =
-               new registerForm();
-
+            registerForm register = new registerForm();
             register.Show();
             this.Hide();
         }
@@ -66,6 +61,9 @@ namespace ProjrctGym
 
                         if (userCount > 0)
                         {
+                            // 🎯 2. ලොගින් එක සාර්ථක වුණු ගමන්ම Textbox එකේ තියෙන නම අපේ Variable එකට සේව් කළා
+                            LoggedInUser = txtUsername.Text.Trim();
+
                             MessageBox.Show(
                                 "Login Successful! Welcome Back to GymCare",
                                 "Success",
@@ -99,6 +97,11 @@ namespace ProjrctGym
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
+        }
+
+        private void homePage_Load(object sender, EventArgs e)
+        {
+            // හිස්ව තබන්න
         }
     }
 }
