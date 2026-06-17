@@ -39,3 +39,4 @@ E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_feedback.resou
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_nutrition.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_workout.resources
 E:\programing works\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_profile.resources
+D:\Documents\Projects\ProjrctGym\ProjrctGym\obj\Debug\ProjrctGym.UC_profile.resources

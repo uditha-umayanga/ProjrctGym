@@ -72,7 +72,7 @@ namespace ProjrctGym
                                 MessageBoxButtons.OK,
                                 MessageBoxIcon.Information);
 
-                            Dashboard dashboardPage = new Dashboard();
+                            Dashboard dashboardPage = new Dashboard(txtUsername.Text.Trim());
                             this.Hide();
                             dashboardPage.Show();
                         }

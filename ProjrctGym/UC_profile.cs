@@ -12,9 +12,13 @@ namespace ProjrctGym
 {
     public partial class UC_profile : UserControl
     {
-        public UC_profile()
+        
+        public UC_profile(string username)
         {
             InitializeComponent();
+
+            
+            label1.Text = username;
         }
     }
 }

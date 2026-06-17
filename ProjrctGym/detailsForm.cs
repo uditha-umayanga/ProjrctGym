@@ -119,7 +119,7 @@ namespace ProjrctGym
 
                             MessageBox.Show("Details Saved Successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                        Dashboard dashboardPage = new Dashboard();
+                        Dashboard dashboardPage = new Dashboard(loggedInUser);
                         this.Hide();
                         dashboardPage.Show();
 
