@@ -176,6 +176,7 @@ namespace ProjrctGym
             this.ClientSize = new System.Drawing.Size(868, 558);
             this.Controls.Add(this.pictureGym);
             this.Controls.Add(this.panelLeft);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.Name = "homePage";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
