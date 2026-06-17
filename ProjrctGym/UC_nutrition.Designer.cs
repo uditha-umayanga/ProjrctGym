@@ -2,15 +2,8 @@
 {
     partial class UC_nutrition
     {
-        /// <summary> 
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary> 
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,37 +15,104 @@
 
         #region Component Designer generated code
 
-        /// <summary> 
-        /// Required method for Designer support - do not modify 
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
+            this.dgvNutrition = new System.Windows.Forms.DataGridView();
+            this.lblGoal = new System.Windows.Forms.Label();
+            this.lblIntensity = new System.Windows.Forms.Label();
+            this.cmbGoal = new System.Windows.Forms.ComboBox();
+            this.cmbIntensity = new System.Windows.Forms.ComboBox();
+            this.btnGetPlan = new System.Windows.Forms.Button();
+            this.lblSummary = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvNutrition)).BeginInit();
             this.SuspendLayout();
             // 
-            // label1
+            // dgvNutrition
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(63, 56);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(69, 13);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Nutrition plan";
+            this.dgvNutrition.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvNutrition.Location = new System.Drawing.Point(390, 71);
+            this.dgvNutrition.Name = "dgvNutrition";
+            this.dgvNutrition.Size = new System.Drawing.Size(280, 180);
+            this.dgvNutrition.TabIndex = 0;
+            // 
+            // lblGoal
+            // 
+            this.lblGoal.AutoSize = true;
+            this.lblGoal.Location = new System.Drawing.Point(41, 61);
+            this.lblGoal.Name = "lblGoal";
+            this.lblGoal.Size = new System.Drawing.Size(52, 13);
+            this.lblGoal.TabIndex = 1;
+            this.lblGoal.Text = "Your goal";
+            // 
+            // lblIntensity
+            // 
+            this.lblIntensity.AutoSize = true;
+            this.lblIntensity.Location = new System.Drawing.Point(41, 124);
+            this.lblIntensity.Name = "lblIntensity";
+            this.lblIntensity.Size = new System.Drawing.Size(112, 13);
+            this.lblIntensity.TabIndex = 2;
+            this.lblIntensity.Text = "How intense get result";
+            // 
+            // cmbGoal
+            // 
+            this.cmbGoal.FormattingEnabled = true;
+            this.cmbGoal.Location = new System.Drawing.Point(197, 61);
+            this.cmbGoal.Name = "cmbGoal";
+            this.cmbGoal.Size = new System.Drawing.Size(121, 21);
+            this.cmbGoal.TabIndex = 3;
+            // 
+            // cmbIntensity
+            // 
+            this.cmbIntensity.FormattingEnabled = true;
+            this.cmbIntensity.Location = new System.Drawing.Point(197, 124);
+            this.cmbIntensity.Name = "cmbIntensity";
+            this.cmbIntensity.Size = new System.Drawing.Size(121, 21);
+            this.cmbIntensity.TabIndex = 4;
+            // 
+            // btnGetPlan
+            // 
+            this.btnGetPlan.Location = new System.Drawing.Point(44, 197);
+            this.btnGetPlan.Name = "btnGetPlan";
+            this.btnGetPlan.Size = new System.Drawing.Size(97, 24);
+            this.btnGetPlan.TabIndex = 5;
+            this.btnGetPlan.Text = "Get your plan";
+            this.btnGetPlan.UseVisualStyleBackColor = true;
+            this.btnGetPlan.Click += new System.EventHandler(this.btnGetPlan_Click);
+            // 
+            // lblSummary
+            // 
+            this.lblSummary.AutoSize = true;
+            this.lblSummary.Location = new System.Drawing.Point(390, 52);
+            this.lblSummary.Name = "lblSummary";
+            this.lblSummary.Size = new System.Drawing.Size(52, 13);
+            this.lblSummary.TabIndex = 6;
+            this.lblSummary.Text = "Your plan";
             // 
             // UC_nutrition
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblSummary);
+            this.Controls.Add(this.btnGetPlan);
+            this.Controls.Add(this.cmbIntensity);
+            this.Controls.Add(this.cmbGoal);
+            this.Controls.Add(this.lblIntensity);
+            this.Controls.Add(this.lblGoal);
+            this.Controls.Add(this.dgvNutrition);
             this.Name = "UC_nutrition";
+            this.Size = new System.Drawing.Size(694, 284);
+            this.Load += new System.EventHandler(this.UC_nutrition_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvNutrition)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
-
         }
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.DataGridView dgvNutrition;
+        private System.Windows.Forms.Label lblGoal;
+        private System.Windows.Forms.Label lblIntensity;
+        private System.Windows.Forms.ComboBox cmbGoal;
+        private System.Windows.Forms.ComboBox cmbIntensity;
+        private System.Windows.Forms.Button btnGetPlan;
+        private System.Windows.Forms.Label lblSummary;
     }
 }
