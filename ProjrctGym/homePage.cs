@@ -6,53 +6,56 @@ namespace ProjrctGym
 {
     public partial class homePage : Form
     {
+        // 1. ලොග් වුණු යූසර්ව මුළු ප්‍රොජෙක්ට් එකටම මතක තියාගන්න Static Variable එක මෙතන හැදුවා
+        public static string LoggedInUser = "";
+
         public homePage()
         {
             InitializeComponent();
         }
 
-     
-
         private void button1_Click(object sender, EventArgs e)
         {
-           
-              
-            
+            // හිස්ව තබන්න
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            registerForm register =
-               new registerForm();
-
+            registerForm register = new registerForm();
             register.Show();
             this.Hide();
         }
 
         private void txtUsername_TextChanged(object sender, EventArgs e)
         {
-
+            // හිස්ව තබන්න
         }
 
         private void button2_Click_1(object sender, EventArgs e)
         {
-            registerForm register =
-               new registerForm();
-
+            registerForm register = new registerForm();
             register.Show();
             this.Hide();
         }
 
+        // 2. මෙන්න මේක තමයි ඔයාගේ නියම ලොගින් බටන් එක (button1_Click_1)
         private void button1_Click_1(object sender, EventArgs e)
         {
+         Updated upstream
             // Validation tika uda thiyenawa...
 
             // Query eka liyanna (Oyaage database eke table ekatai columns walatai hariyanna wenas karanna)
+
+            // 💡 සටහන: User_Details එකේ ලොගින් වෙන්න පාවිච්චි කරන්නේ Username නම් full_name වෙනුවට Username කියලා වෙනස් කරන්න
+         Stashed changes
             string query = "SELECT COUNT(*) FROM User_Details WHERE full_name=@name AND password_hash=@password";
 
             try
             {
+     Updated upstream
                 // 1. Api kalin hadapu class eken object ekak hadagannawa
+
+         Stashed changes
                 DBConnection db = new DBConnection();
 
                 // 2. Class eken connection eka gannawa
@@ -70,6 +73,9 @@ namespace ProjrctGym
 
                         if (userCount > 0)
                         {
+                            // 3. 🎯 ලොගින් එක සාර්ථක වුණු ගමන්ම Textbox එකේ තියෙන නම අපේ Variable එකට සේව් කළා
+                            LoggedInUser = txtUsername.Text.Trim();
+
                             MessageBox.Show(
                                 "Login Successful! Welcome Back to GymCare",
                                 "Success",
@@ -105,6 +111,11 @@ namespace ProjrctGym
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
+        }
+
+        private void homePage_Load(object sender, EventArgs e)
+        {
+            // හිස්ව තබන්න
         }
     }
 }
