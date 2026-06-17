@@ -28,6 +28,7 @@ namespace ProjrctGym
 
         private void LoadWorkoutData()
         {
+            //database connection
            
             string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises";
 
