@@ -1,0 +1,25 @@
+use GymCareDbB;
+
+INSERT INTO WorkoutPlans (PlanID, ExerciseID, ExerciseName, Sets, RepsOrDuration) VALUES
+('F01', 1, 'Wall Push-ups', 3, '10 Reps'),
+('F01', 2, 'Bodyweight Squats', 3, '8 Reps'),
+('F01', 3, 'Glute Bridges', 3, '10 Reps'),
+('M01', 1, 'Push-ups', 3, '8 Reps'),
+('M01', 2, 'Bodyweight Squats', 3, '10 Reps'),
+('M01', 3, 'Plank', 3, '20 Seconds'),
+('M01', 4, 'Jumping Jacks', 3, '30 Seconds'),
+('M02', 1, 'Standard Push-ups', 3, '12 Reps'),
+('M02', 2, 'Diamond Push-ups', 3, '8 Reps'),
+('M02', 3, 'Bodyweight Squats', 3, '15 Reps'),
+('M02', 4, 'Pull-ups', 3, '5 Reps'),
+('M02', 5, 'Plank', 3, '45 Seconds'),
+('M03', 1, 'Standard Push-ups', 4, '15 Reps'),
+('M03', 2, 'Decline Push-ups', 3, '12 Reps'),
+('M03', 3, 'Weighted Squats', 3, '12 Reps'),
+('M03', 4, 'Dips', 3, '10 Reps'),
+('M04', 1, 'Push-ups', 3, '15 Reps'),
+('M04', 2, 'Bodyweight Squats', 3, '15 Reps'),
+('M04', 3, 'Jumping Jacks', 3, '45 Seconds'),
+('M05', 1, 'Standard Push-ups', 3, '20 Reps'),
+('M05', 2, 'Diamond Push-ups', 3, '10 Reps'),
+('M05', 3, 'Bodyweight Squats', 3, '20 Reps');
