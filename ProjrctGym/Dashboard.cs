@@ -23,19 +23,16 @@ namespace ProjrctGym
             // Assign username to the variable
             loggedInUser = username;
 
-            
             lblTitle.Text = "Hello , " + loggedInUser + "  Let's make today count";
         }
 
-        
         private void addUserControl(UserControl uc, string titleText)
         {
-            uc.Dock = DockStyle.Fill; 
-            panel3.Controls.Clear(); 
-            panel3.Controls.Add(uc); 
+            uc.Dock = DockStyle.Fill;
+            panel3.Controls.Clear();
+            panel3.Controls.Add(uc);
             uc.BringToFront();
 
-            
             lblTitle.Text = titleText + " - " + loggedInUser;
         }
 
@@ -55,7 +52,7 @@ namespace ProjrctGym
 
         private void Feedback_Click(object sender, EventArgs e)
         {
-            // switching feedback form when clicking feedback icon
+            // දෙපැත්තේම namespace එක සමාන නිසා දැන් මෙතනට කෙලින්ම UC_feedback කියලා ගන්න පුළුවන් මචං
             UC_feedback feedback = new UC_feedback();
             addUserControl(feedback, "User Feedback");
         }
@@ -73,14 +70,12 @@ namespace ProjrctGym
 
         private void Dashboard_Load(object sender, EventArgs e)
         {
-            
+
         }
 
         private void pictureBox2_Click_1(object sender, EventArgs e)
         {
-            homePage home =
-               new homePage();
-
+            homePage home = new homePage();
             home.Show();
             this.Hide();
         }
@@ -97,6 +92,13 @@ namespace ProjrctGym
 
         private void textBox1_TextChanged(object sender, EventArgs e)
         {
+
+        }
+
+        private void Dashboard_Load_1(object sender, EventArgs e)
+        {
+            // TODO: This line of code loads data into the 'gymCareDBDataSet.feedback' table. You can move, or remove it, as needed.
+            this.feedbackTableAdapter.Fill(this.gymCareDBDataSet.feedback);
 
         }
     }

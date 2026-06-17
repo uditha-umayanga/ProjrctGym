@@ -67,6 +67,11 @@
     <Compile Include="Feedback Form.Designer.cs">
       <DependentUpon>Feedback Form.cs</DependentUpon>
     </Compile>
+    <Compile Include="GymCareDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GymCareDBDataSet.xsd</DependentUpon>
+    </Compile>
     <Compile Include="homePage.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -169,6 +174,17 @@
     <EmbeddedResource Include="WorkOutPlan.resx">
       <DependentUpon>WorkOutPlan.cs</DependentUpon>
     </EmbeddedResource>
+    <None Include="GymCareDBDataSet.xsc">
+      <DependentUpon>GymCareDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="GymCareDBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>GymCareDBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="GymCareDBDataSet.xss">
+      <DependentUpon>GymCareDBDataSet.xsd</DependentUpon>
+    </None>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
