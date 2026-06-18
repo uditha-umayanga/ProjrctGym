@@ -12,7 +12,7 @@ namespace ProjrctGym
 {
     public partial class Dashboard : Form
     {
-        // 1. Log wela inna userge nama save karaganna variable eka
+      
         private string loggedInUser;
 
         // add parameters to constructor
@@ -62,7 +62,7 @@ namespace ProjrctGym
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            // 4. UC_profile ekata loggedInUser pass karanawa
+            //  UC_profile ekata loggedInUser pass karanawa
             UC_profile profile = new UC_profile(loggedInUser);
             addUserControl(profile, "User Profile");
         }
