@@ -20,5 +20,10 @@ namespace ProjrctGym
             
             label1.Text = username;
         }
+
+        private void UC_profile_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
