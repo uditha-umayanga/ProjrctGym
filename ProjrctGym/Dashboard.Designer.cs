@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea3 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend3 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series3 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Dashboard));
             this.panel1 = new System.Windows.Forms.Panel();
             this.Nutrition = new System.Windows.Forms.PictureBox();
@@ -57,11 +57,11 @@
             this.textBox3 = new System.Windows.Forms.TextBox();
             this.panel7 = new System.Windows.Forms.Panel();
             this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.textBox8 = new System.Windows.Forms.TextBox();
-            this.textBox9 = new System.Windows.Forms.TextBox();
+            this.textAge = new System.Windows.Forms.TextBox();
+            this.textWeight = new System.Windows.Forms.TextBox();
+            this.textHeight = new System.Windows.Forms.TextBox();
+            this.textGender = new System.Windows.Forms.TextBox();
+            this.textActivity = new System.Windows.Forms.TextBox();
             this.textBox10 = new System.Windows.Forms.TextBox();
             this.textBox11 = new System.Windows.Forms.TextBox();
             this.textBox13 = new System.Windows.Forms.TextBox();
@@ -255,17 +255,17 @@
             // 
             // chart1
             // 
-            chartArea3.Name = "ChartArea1";
-            this.chart1.ChartAreas.Add(chartArea3);
-            legend3.Name = "Legend1";
-            this.chart1.Legends.Add(legend3);
+            chartArea1.Name = "ChartArea1";
+            this.chart1.ChartAreas.Add(chartArea1);
+            legend1.Name = "Legend1";
+            this.chart1.Legends.Add(legend1);
             this.chart1.Location = new System.Drawing.Point(597, 82);
             this.chart1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.chart1.Name = "chart1";
-            series3.ChartArea = "ChartArea1";
-            series3.Legend = "Legend1";
-            series3.Name = "Series1";
-            this.chart1.Series.Add(series3);
+            series1.ChartArea = "ChartArea1";
+            series1.Legend = "Legend1";
+            series1.Name = "Series1";
+            this.chart1.Series.Add(series1);
             this.chart1.Size = new System.Drawing.Size(345, 209);
             this.chart1.TabIndex = 2;
             this.chart1.Text = "chart1";
@@ -385,11 +385,11 @@
             this.panel7.Controls.Add(this.textBox13);
             this.panel7.Controls.Add(this.textBox11);
             this.panel7.Controls.Add(this.textBox10);
-            this.panel7.Controls.Add(this.textBox9);
-            this.panel7.Controls.Add(this.textBox8);
-            this.panel7.Controls.Add(this.textBox7);
-            this.panel7.Controls.Add(this.textBox6);
-            this.panel7.Controls.Add(this.textBox5);
+            this.panel7.Controls.Add(this.textActivity);
+            this.panel7.Controls.Add(this.textGender);
+            this.panel7.Controls.Add(this.textHeight);
+            this.panel7.Controls.Add(this.textWeight);
+            this.panel7.Controls.Add(this.textAge);
             this.panel7.Controls.Add(this.textBox4);
             this.panel7.ForeColor = System.Drawing.Color.Teal;
             this.panel7.Location = new System.Drawing.Point(529, 14);
@@ -408,55 +408,55 @@
             this.textBox4.TabIndex = 0;
             this.textBox4.Text = "Your BioMetrics";
             // 
-            // textBox5
+            // textAge
             // 
-            this.textBox5.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox5.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox5.ForeColor = System.Drawing.Color.Teal;
-            this.textBox5.Location = new System.Drawing.Point(13, 145);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(79, 33);
-            this.textBox5.TabIndex = 1;
+            this.textAge.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textAge.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textAge.ForeColor = System.Drawing.Color.Teal;
+            this.textAge.Location = new System.Drawing.Point(13, 145);
+            this.textAge.Name = "textAge";
+            this.textAge.Size = new System.Drawing.Size(79, 33);
+            this.textAge.TabIndex = 1;
             // 
-            // textBox6
+            // textWeight
             // 
-            this.textBox6.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox6.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox6.ForeColor = System.Drawing.Color.Teal;
-            this.textBox6.Location = new System.Drawing.Point(130, 145);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(79, 33);
-            this.textBox6.TabIndex = 2;
+            this.textWeight.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textWeight.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textWeight.ForeColor = System.Drawing.Color.Teal;
+            this.textWeight.Location = new System.Drawing.Point(130, 145);
+            this.textWeight.Name = "textWeight";
+            this.textWeight.Size = new System.Drawing.Size(79, 33);
+            this.textWeight.TabIndex = 2;
             // 
-            // textBox7
+            // textHeight
             // 
-            this.textBox7.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox7.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox7.ForeColor = System.Drawing.Color.Teal;
-            this.textBox7.Location = new System.Drawing.Point(249, 145);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(79, 33);
-            this.textBox7.TabIndex = 3;
+            this.textHeight.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textHeight.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textHeight.ForeColor = System.Drawing.Color.Teal;
+            this.textHeight.Location = new System.Drawing.Point(249, 145);
+            this.textHeight.Name = "textHeight";
+            this.textHeight.Size = new System.Drawing.Size(79, 33);
+            this.textHeight.TabIndex = 3;
             // 
-            // textBox8
+            // textGender
             // 
-            this.textBox8.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox8.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox8.ForeColor = System.Drawing.Color.Teal;
-            this.textBox8.Location = new System.Drawing.Point(375, 145);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(79, 33);
-            this.textBox8.TabIndex = 4;
+            this.textGender.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textGender.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textGender.ForeColor = System.Drawing.Color.Teal;
+            this.textGender.Location = new System.Drawing.Point(375, 145);
+            this.textGender.Name = "textGender";
+            this.textGender.Size = new System.Drawing.Size(79, 33);
+            this.textGender.TabIndex = 4;
             // 
-            // textBox9
+            // textActivity
             // 
-            this.textBox9.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox9.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox9.ForeColor = System.Drawing.Color.Teal;
-            this.textBox9.Location = new System.Drawing.Point(505, 145);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(79, 33);
-            this.textBox9.TabIndex = 5;
+            this.textActivity.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.textActivity.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textActivity.ForeColor = System.Drawing.Color.Teal;
+            this.textActivity.Location = new System.Drawing.Point(505, 145);
+            this.textActivity.Name = "textActivity";
+            this.textActivity.Size = new System.Drawing.Size(79, 33);
+            this.textActivity.TabIndex = 5;
             // 
             // textBox10
             // 
@@ -704,11 +704,11 @@
         private System.Windows.Forms.TextBox textBox13;
         private System.Windows.Forms.TextBox textBox11;
         private System.Windows.Forms.TextBox textBox10;
-        private System.Windows.Forms.TextBox textBox9;
-        private System.Windows.Forms.TextBox textBox8;
-        private System.Windows.Forms.TextBox textBox7;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.TextBox textActivity;
+        private System.Windows.Forms.TextBox textGender;
+        private System.Windows.Forms.TextBox textHeight;
+        private System.Windows.Forms.TextBox textWeight;
+        private System.Windows.Forms.TextBox textAge;
         private System.Windows.Forms.TextBox textBox4;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Button button1;
