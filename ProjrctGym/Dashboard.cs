@@ -24,7 +24,7 @@ namespace ProjrctGym
             loggedInUser = username;
 
             
-            lblTitle.Text = "Dashboard - " + loggedInUser;
+            lblTitle.Text = "No Excuses, Let's go to work " + loggedInUser ;
         }
 
         
@@ -86,6 +86,16 @@ namespace ProjrctGym
         }
 
         private void textBox3_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lblTitle_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
         {
 
         }
