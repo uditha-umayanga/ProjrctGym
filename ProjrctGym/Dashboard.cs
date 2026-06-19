@@ -12,92 +12,88 @@ namespace ProjrctGym
 {
     public partial class Dashboard : Form
     {
-      
         private string loggedInUser;
 
-        // add parameters to constructor
+        // Constructor accepting the logged-in user's name
         public Dashboard(string username)
         {
             InitializeComponent();
 
-            // Assign username to the variable
+            
             loggedInUser = username;
 
-            
-            lblTitle.Text = "No Excuses, Let's go to work " + loggedInUser ;
+            lblTitle.Text = "No Excuses, Let's go to work " + loggedInUser;
         }
 
         
         private void addUserControl(UserControl uc, string titleText)
         {
-            uc.Dock = DockStyle.Fill; 
-            panel3.Controls.Clear(); 
-            panel3.Controls.Add(uc); 
+            uc.Dock = DockStyle.Fill;
+            panel3.Controls.Clear();
+            panel3.Controls.Add(uc);
             uc.BringToFront();
 
-            
             lblTitle.Text = titleText + " - " + loggedInUser;
         }
 
         private void pictureBox2_Click(object sender, EventArgs e)
         {
-            // switching workout form when clicking workout icon
+           
             UC_workout dashboard = new UC_workout();
             addUserControl(dashboard, "Workout Dashboard");
         }
 
         private void pictureBox5_Click(object sender, EventArgs e)
         {
-            // switching nutrition form when clicking nutrition icon
+            
             UC_nutrition nutrition = new UC_nutrition();
             addUserControl(nutrition, "Nutrition Plan");
         }
 
         private void Feedback_Click(object sender, EventArgs e)
         {
-            // switching feedback form when clicking feedback icon
+        
             UC_feedback feedback = new UC_feedback();
             addUserControl(feedback, "User Feedback");
         }
 
         private void pictureBox1_Click(object sender, EventArgs e)
         {
-            //  UC_profile ekata loggedInUser pass karanawa
+            
             UC_profile profile = new UC_profile(loggedInUser);
             addUserControl(profile, "User Profile");
         }
 
-        private void panel3_Paint(object sender, PaintEventArgs e)
-        {
-        }
-
-        private void Dashboard_Load(object sender, EventArgs e)
-        {
-            
-        }
-
         private void pictureBox2_Click_1(object sender, EventArgs e)
         {
-            homePage home =
-               new homePage();
-
+          
+            homePage home = new homePage();
             home.Show();
             this.Hide();
         }
 
-        private void textBox3_TextChanged(object sender, EventArgs e)
-        {
+      
+
+        private void panel3_Paint(object sender, PaintEventArgs e)
+        { 
 
         }
-
+        private void Dashboard_Load(object sender, EventArgs e)
+        {
+        
+        }
+        private void textBox3_TextChanged(object sender, EventArgs e)
+        {
+        
+        }
         private void lblTitle_Click(object sender, EventArgs e)
         {
 
         }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
+            
+        private void textBox1_TextChanged(object sender, EventArgs e) 
         {
-
+        
         }
     }
 }

@@ -117,6 +117,7 @@
     <Compile Include="UC_workout.Designer.cs">
       <DependentUpon>UC_workout.cs</DependentUpon>
     </Compile>
+    <Compile Include="UserSession.cs" />
     <Compile Include="WorkOutPlan.cs">
       <SubType>Form</SubType>
     </Compile>

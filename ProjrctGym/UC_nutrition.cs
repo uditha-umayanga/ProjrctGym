@@ -16,22 +16,20 @@ namespace ProjrctGym
 
         private void UC_nutrition_Load(object sender, EventArgs e)
         {
-            // Populate the Goal combo box
+           
             cmbGoal.Items.Clear();
             cmbGoal.Items.Add("Cut");
             cmbGoal.Items.Add("Bulk");
 
-            // Populate the Intensity combo box
+            
             cmbIntensity.Items.Clear();
             cmbIntensity.Items.Add("Hard");
             cmbIntensity.Items.Add("Moderate");
             cmbIntensity.Items.Add("Slow");
 
-            // NOTE: LoadNutritionData() is intentionally NOT called here anymore.
-            // The grid only populates after the user picks Goal + Intensity and clicks the button.
         }
 
-        // ============ MAIN BUTTON CLICK ============
+       
         private void btnGetPlan_Click(object sender, EventArgs e)
         {
             if (cmbGoal.SelectedItem == null || cmbIntensity.SelectedItem == null)
@@ -46,7 +44,7 @@ namespace ProjrctGym
             GenerateNutritionPlan(goal, intensity);
         }
 
-        // ============ CORE LOGIC ============
+       
         private void GenerateNutritionPlan(string goal, string intensity)
         {
             using (SqlConnection conn = new SqlConnection(connectionString))
@@ -55,7 +53,7 @@ namespace ProjrctGym
                 {
                     conn.Open();
 
-                    // 1. Get Progress Level adjustments (calories, protein multiplier, workout days)
+                    //  Get Progress Level adjustments (calories, protein multiplier, workout days)
                     int calorieAdjust = 0;
                     decimal proteinMultiplier = 1.2m;
                     int workoutDays = 4;
@@ -79,7 +77,7 @@ namespace ProjrctGym
                         }
                     }
 
-                    // 2. Base calories by goal, adjusted by intensity
+                    // Base calories by goal, adjusted by intensity
                     int baseCalories = goal == "Bulk" ? 2400 : 2000;
                     int finalCalories = baseCalories + calorieAdjust;
 
@@ -87,7 +85,7 @@ namespace ProjrctGym
                     decimal referenceWeightKg = 70m;
                     int finalProtein = (int)(referenceWeightKg * proteinMultiplier);
 
-                    // 3. Get matching food items from SriLankanFoodItem table
+                    //  Get matching food items from SriLankanFoodItem table
                     DataTable foodTable = new DataTable();
                     string foodQuery = "SELECT MealTime, FoodName, ServingSize, Calories, Protein_g, Carbs_g, Fat_g " +
                                         "FROM SriLankanFoodItem WHERE Category = @Goal OR Category = 'Both' " +
@@ -101,7 +99,7 @@ namespace ProjrctGym
                         }
                     }
 
-                    // 4. Display results in the grid
+                   
                     DisplayPlan(goal, intensity, finalCalories, finalProtein, workoutDays, levelDescription, foodTable);
                 }
                 catch (Exception ex)
@@ -111,7 +109,7 @@ namespace ProjrctGym
             }
         }
 
-        // ============ DISPLAY RESULTS IN dgvNutrition ============
+       
         private void DisplayPlan(string goal, string intensity, int calories, int protein,
                                   int workoutDays, string levelDescription, DataTable foodTable)
         {
