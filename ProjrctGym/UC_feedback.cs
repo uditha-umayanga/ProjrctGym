@@ -15,10 +15,12 @@ namespace ProjrctGym
     {
         //  Make sure to replace '.' with your actual SQL Server Name if required
         private string connectionString = @"Data Source=localhost;Initial Catalog=GymCareDB;Integrated Security=True";
+        private string currentUser;
 
-        public UC_feedback()
+        public UC_feedback(string username)
         {
             InitializeComponent();
+            currentUser = username;
         }
 
         private void UC_feedback_Load(object sender, EventArgs e)
@@ -32,10 +34,7 @@ namespace ProjrctGym
 
         private void button1_Click(object sender, EventArgs e)
         {
-            //  Fetch user session configuration
-            string username = UserSession.CurrentUsername;
-
-            if (string.IsNullOrEmpty(username))
+            if (string.IsNullOrEmpty(currentUser))
             {
                 MessageBox.Show("No active user session detected. Please log in first.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
@@ -43,41 +42,41 @@ namespace ProjrctGym
 
             DateTime feedbackDate = DateTime.Now;
 
-            //  Parse from your default text box configurations safely
+            // Parse from your default text box configurations safely
             decimal weight = 0;
             decimal.TryParse(textBox3.Text, out weight);
 
             decimal height = 0;
             decimal.TryParse(textBox7.Text, out height);
 
-            //  Fallback extraction method for your CheckedListBox fields
+            // Fallback extraction method for your CheckedListBox fields
             string difficulty = "Normal";
             if (checkedListBox1.CheckedItems.Count > 0)
             {
                 difficulty = checkedListBox1.CheckedItems[0].ToString();
             }
 
-            //  Evaluate task checkbox item state toggle
+            // Evaluate task checkbox item state toggle
             int isTaskComplete = 0;
             if (checkedListBox2.CheckedItems.Count > 0)
             {
                 isTaskComplete = 1;
             }
 
-           
             string comments = textBox1.Text;
 
-            //  Query execution setup
+            // Query execution setup
             string query = @"INSERT INTO gym_feedback 
-                            (username, feedback_date, today_weight, today_height, workout_difficulty, is_task_complete, additional_comments) 
-                            VALUES 
-                            (@Username, @FeedbackDate, @Weight, @Height, @Difficulty, @IsTaskComplete, @Comments)";
+                    (username, feedback_date, today_weight, today_height, workout_difficulty, is_task_complete, additional_comments) 
+                    VALUES 
+                    (@Username, @FeedbackDate, @Weight, @Height, @Difficulty, @IsTaskComplete, @Comments)";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
                 using (SqlCommand command = new SqlCommand(query, connection))
                 {
-                    command.Parameters.Add("@Username", SqlDbType.VarChar, 100).Value = username;
+                    // Methana @Username ekata 'currentUser' eka pass karanna
+                    command.Parameters.Add("@Username", SqlDbType.VarChar, 100).Value = currentUser;
                     command.Parameters.Add("@FeedbackDate", SqlDbType.Date).Value = feedbackDate;
                     command.Parameters.Add("@Weight", SqlDbType.Decimal).Value = weight;
                     command.Parameters.Add("@Height", SqlDbType.Decimal).Value = height;
@@ -121,5 +120,10 @@ namespace ProjrctGym
         private void checkedListBox1_SelectedIndexChanged(object sender, EventArgs e) { }
         private void checkedListBox2_SelectedIndexChanged(object sender, EventArgs e) { }
         private void groupBox1_Enter(object sender, EventArgs e) { }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

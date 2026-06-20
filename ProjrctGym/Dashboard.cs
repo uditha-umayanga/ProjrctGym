@@ -39,21 +39,21 @@ namespace ProjrctGym
         private void pictureBox2_Click(object sender, EventArgs e)
         {
            
-            UC_workout dashboard = new UC_workout();
+            UC_workout dashboard = new UC_workout(loggedInUser);
             addUserControl(dashboard, "Workout Dashboard");
         }
 
         private void pictureBox5_Click(object sender, EventArgs e)
         {
             
-            UC_nutrition nutrition = new UC_nutrition();
+            UC_nutrition nutrition = new UC_nutrition(loggedInUser);
             addUserControl(nutrition, "Nutrition Plan");
         }
 
         private void Feedback_Click(object sender, EventArgs e)
         {
         
-            UC_feedback feedback = new UC_feedback();
+            UC_feedback feedback = new UC_feedback(loggedInUser);
             addUserControl(feedback, "User Feedback");
         }
 
@@ -94,6 +94,11 @@ namespace ProjrctGym
         private void textBox1_TextChanged(object sender, EventArgs e) 
         {
         
+        }
+
+        private void Dashboard_Load_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

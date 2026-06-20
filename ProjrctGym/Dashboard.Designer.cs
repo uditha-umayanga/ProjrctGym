@@ -109,9 +109,9 @@
             this.panel1.Controls.Add(this.panel4);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Left;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.panel1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(125, 516);
+            this.panel1.Size = new System.Drawing.Size(94, 419);
             this.panel1.TabIndex = 0;
             // 
             // panel4
@@ -123,19 +123,19 @@
             this.panel4.Controls.Add(this.Feedback);
             this.panel4.Controls.Add(this.workout);
             this.panel4.Controls.Add(this.Nutrition);
-            this.panel4.Location = new System.Drawing.Point(20, 17);
-            this.panel4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel4.Location = new System.Drawing.Point(15, 14);
+            this.panel4.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(85, 473);
+            this.panel4.Size = new System.Drawing.Size(64, 384);
             this.panel4.TabIndex = 0;
             // 
             // pictureBox3
             // 
             this.pictureBox3.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox3.Image")));
-            this.pictureBox3.Location = new System.Drawing.Point(13, 377);
-            this.pictureBox3.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.pictureBox3.Location = new System.Drawing.Point(10, 306);
+            this.pictureBox3.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(45, 32);
+            this.pictureBox3.Size = new System.Drawing.Size(34, 26);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox3.TabIndex = 1;
             this.pictureBox3.TabStop = false;
@@ -143,10 +143,10 @@
             // pictureBox6
             // 
             this.pictureBox6.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox6.Image")));
-            this.pictureBox6.Location = new System.Drawing.Point(13, 426);
-            this.pictureBox6.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.pictureBox6.Location = new System.Drawing.Point(10, 346);
+            this.pictureBox6.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.pictureBox6.Name = "pictureBox6";
-            this.pictureBox6.Size = new System.Drawing.Size(45, 32);
+            this.pictureBox6.Size = new System.Drawing.Size(34, 26);
             this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox6.TabIndex = 0;
             this.pictureBox6.TabStop = false;
@@ -154,10 +154,10 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(-5, 1);
-            this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.pictureBox1.Location = new System.Drawing.Point(-4, 1);
+            this.pictureBox1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(91, 73);
+            this.pictureBox1.Size = new System.Drawing.Size(68, 59);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 0;
             this.pictureBox1.TabStop = false;
@@ -166,10 +166,10 @@
             // Feedback
             // 
             this.Feedback.Image = ((System.Drawing.Image)(resources.GetObject("Feedback.Image")));
-            this.Feedback.Location = new System.Drawing.Point(13, 244);
-            this.Feedback.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.Feedback.Location = new System.Drawing.Point(10, 198);
+            this.Feedback.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.Feedback.Name = "Feedback";
-            this.Feedback.Size = new System.Drawing.Size(53, 47);
+            this.Feedback.Size = new System.Drawing.Size(40, 38);
             this.Feedback.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.Feedback.TabIndex = 0;
             this.Feedback.TabStop = false;
@@ -178,10 +178,10 @@
             // workout
             // 
             this.workout.Image = ((System.Drawing.Image)(resources.GetObject("workout.Image")));
-            this.workout.Location = new System.Drawing.Point(16, 106);
-            this.workout.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.workout.Location = new System.Drawing.Point(12, 86);
+            this.workout.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.workout.Name = "workout";
-            this.workout.Size = new System.Drawing.Size(51, 47);
+            this.workout.Size = new System.Drawing.Size(38, 38);
             this.workout.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.workout.TabIndex = 0;
             this.workout.TabStop = false;
@@ -190,10 +190,10 @@
             // Nutrition
             // 
             this.Nutrition.Image = ((System.Drawing.Image)(resources.GetObject("Nutrition.Image")));
-            this.Nutrition.Location = new System.Drawing.Point(13, 175);
-            this.Nutrition.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.Nutrition.Location = new System.Drawing.Point(10, 142);
+            this.Nutrition.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.Nutrition.Name = "Nutrition";
-            this.Nutrition.Size = new System.Drawing.Size(53, 41);
+            this.Nutrition.Size = new System.Drawing.Size(40, 33);
             this.Nutrition.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.Nutrition.TabIndex = 0;
             this.Nutrition.TabStop = false;
@@ -205,10 +205,10 @@
             this.flowLayoutPanel1.Controls.Add(this.panel2);
             this.flowLayoutPanel1.Controls.Add(this.panel3);
             this.flowLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(125, 0);
-            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(94, 0);
+            this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
-            this.flowLayoutPanel1.Size = new System.Drawing.Size(1039, 516);
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(779, 419);
             this.flowLayoutPanel1.TabIndex = 1;
             // 
             // panel2
@@ -220,27 +220,26 @@
             this.panel2.Controls.Add(this.textBox1);
             this.panel2.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.panel2.Location = new System.Drawing.Point(3, 1);
-            this.panel2.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.panel2.Location = new System.Drawing.Point(2, 1);
+            this.panel2.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1036, 49);
+            this.panel2.Size = new System.Drawing.Size(777, 40);
             this.panel2.TabIndex = 0;
             // 
             // dateTimePicker1
             // 
-            this.dateTimePicker1.Location = new System.Drawing.Point(568, 11);
-            this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.dateTimePicker1.Location = new System.Drawing.Point(426, 9);
+            this.dateTimePicker1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(389, 34);
+            this.dateTimePicker1.Size = new System.Drawing.Size(293, 29);
             this.dateTimePicker1.TabIndex = 2;
             // 
             // pictureBox2
             // 
             this.pictureBox2.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox2.Image")));
-            this.pictureBox2.Location = new System.Drawing.Point(973, 4);
-            this.pictureBox2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pictureBox2.Location = new System.Drawing.Point(730, 3);
             this.pictureBox2.Name = "pictureBox2";
-            this.pictureBox2.Size = new System.Drawing.Size(52, 44);
+            this.pictureBox2.Size = new System.Drawing.Size(39, 36);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox2.TabIndex = 4;
             this.pictureBox2.TabStop = false;
@@ -249,10 +248,9 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Location = new System.Drawing.Point(13, 16);
-            this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTitle.Location = new System.Drawing.Point(10, 13);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(70, 28);
+            this.lblTitle.Size = new System.Drawing.Size(57, 21);
             this.lblTitle.TabIndex = 3;
             this.lblTitle.Text = "label1";
             this.lblTitle.Click += new System.EventHandler(this.lblTitle_Click);
@@ -261,10 +259,10 @@
             // 
             this.textBox1.BackColor = System.Drawing.Color.Teal;
             this.textBox1.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(3, 6);
-            this.textBox1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.textBox1.Location = new System.Drawing.Point(2, 5);
+            this.textBox1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(523, 43);
+            this.textBox1.Size = new System.Drawing.Size(393, 36);
             this.textBox1.TabIndex = 1;
             this.textBox1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
@@ -274,10 +272,10 @@
             this.panel3.Controls.Add(this.panel7);
             this.panel3.Controls.Add(this.panel6);
             this.panel3.Controls.Add(this.panel5);
-            this.panel3.Location = new System.Drawing.Point(3, 52);
-            this.panel3.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.panel3.Location = new System.Drawing.Point(2, 43);
+            this.panel3.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(1032, 449);
+            this.panel3.Size = new System.Drawing.Size(774, 365);
             this.panel3.TabIndex = 1;
             this.panel3.Paint += new System.Windows.Forms.PaintEventHandler(this.panel3_Paint);
             // 
@@ -301,19 +299,19 @@
             this.panel7.Controls.Add(this.textAge);
             this.panel7.Controls.Add(this.textBox4);
             this.panel7.ForeColor = System.Drawing.Color.Teal;
-            this.panel7.Location = new System.Drawing.Point(471, 11);
-            this.panel7.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel7.Location = new System.Drawing.Point(353, 9);
+            this.panel7.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel7.Name = "panel7";
-            this.panel7.Size = new System.Drawing.Size(545, 154);
+            this.panel7.Size = new System.Drawing.Size(409, 125);
             this.panel7.TabIndex = 2;
             // 
             // pictureBox11
             // 
             this.pictureBox11.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox11.Image")));
-            this.pictureBox11.Location = new System.Drawing.Point(204, 34);
-            this.pictureBox11.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox11.Location = new System.Drawing.Point(153, 28);
+            this.pictureBox11.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox11.Name = "pictureBox11";
-            this.pictureBox11.Size = new System.Drawing.Size(79, 54);
+            this.pictureBox11.Size = new System.Drawing.Size(59, 44);
             this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox11.TabIndex = 16;
             this.pictureBox11.TabStop = false;
@@ -321,10 +319,10 @@
             // pictureBox10
             // 
             this.pictureBox10.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox10.Image")));
-            this.pictureBox10.Location = new System.Drawing.Point(449, 42);
-            this.pictureBox10.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox10.Location = new System.Drawing.Point(337, 34);
+            this.pictureBox10.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox10.Name = "pictureBox10";
-            this.pictureBox10.Size = new System.Drawing.Size(59, 42);
+            this.pictureBox10.Size = new System.Drawing.Size(44, 34);
             this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox10.TabIndex = 15;
             this.pictureBox10.TabStop = false;
@@ -332,10 +330,10 @@
             // pictureBox9
             // 
             this.pictureBox9.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox9.Image")));
-            this.pictureBox9.Location = new System.Drawing.Point(329, 43);
-            this.pictureBox9.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox9.Location = new System.Drawing.Point(247, 35);
+            this.pictureBox9.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox9.Name = "pictureBox9";
-            this.pictureBox9.Size = new System.Drawing.Size(69, 42);
+            this.pictureBox9.Size = new System.Drawing.Size(52, 34);
             this.pictureBox9.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox9.TabIndex = 14;
             this.pictureBox9.TabStop = false;
@@ -343,10 +341,10 @@
             // pictureBox8
             // 
             this.pictureBox8.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox8.Image")));
-            this.pictureBox8.Location = new System.Drawing.Point(108, 39);
-            this.pictureBox8.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox8.Location = new System.Drawing.Point(81, 32);
+            this.pictureBox8.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox8.Name = "pictureBox8";
-            this.pictureBox8.Size = new System.Drawing.Size(64, 42);
+            this.pictureBox8.Size = new System.Drawing.Size(48, 34);
             this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox8.TabIndex = 13;
             this.pictureBox8.TabStop = false;
@@ -354,10 +352,10 @@
             // pictureBox7
             // 
             this.pictureBox7.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox7.Image")));
-            this.pictureBox7.Location = new System.Drawing.Point(12, 39);
-            this.pictureBox7.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox7.Location = new System.Drawing.Point(9, 32);
+            this.pictureBox7.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox7.Name = "pictureBox7";
-            this.pictureBox7.Size = new System.Drawing.Size(71, 43);
+            this.pictureBox7.Size = new System.Drawing.Size(53, 35);
             this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox7.TabIndex = 12;
             this.pictureBox7.TabStop = false;
@@ -366,10 +364,10 @@
             // 
             this.textBox15.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox15.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox15.Location = new System.Drawing.Point(116, 86);
-            this.textBox15.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox15.Location = new System.Drawing.Point(87, 70);
+            this.textBox15.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox15.Name = "textBox15";
-            this.textBox15.Size = new System.Drawing.Size(56, 20);
+            this.textBox15.Size = new System.Drawing.Size(42, 16);
             this.textBox15.TabIndex = 11;
             this.textBox15.Text = "Weight";
             // 
@@ -377,10 +375,10 @@
             // 
             this.textBox14.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox14.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox14.Location = new System.Drawing.Point(427, 86);
-            this.textBox14.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox14.Location = new System.Drawing.Point(320, 70);
+            this.textBox14.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox14.Name = "textBox14";
-            this.textBox14.Size = new System.Drawing.Size(116, 20);
+            this.textBox14.Size = new System.Drawing.Size(87, 16);
             this.textBox14.TabIndex = 10;
             this.textBox14.Text = "Activity Level";
             // 
@@ -388,10 +386,10 @@
             // 
             this.textBox13.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox13.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox13.Location = new System.Drawing.Point(335, 86);
-            this.textBox13.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox13.Location = new System.Drawing.Point(251, 70);
+            this.textBox13.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox13.Name = "textBox13";
-            this.textBox13.Size = new System.Drawing.Size(56, 20);
+            this.textBox13.Size = new System.Drawing.Size(42, 16);
             this.textBox13.TabIndex = 9;
             this.textBox13.Text = "Gender";
             // 
@@ -399,10 +397,10 @@
             // 
             this.textBox11.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox11.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox11.Location = new System.Drawing.Point(225, 86);
-            this.textBox11.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox11.Location = new System.Drawing.Point(169, 70);
+            this.textBox11.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox11.Name = "textBox11";
-            this.textBox11.Size = new System.Drawing.Size(56, 20);
+            this.textBox11.Size = new System.Drawing.Size(42, 16);
             this.textBox11.TabIndex = 7;
             this.textBox11.Text = "Height";
             // 
@@ -410,10 +408,10 @@
             // 
             this.textBox10.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox10.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox10.Location = new System.Drawing.Point(25, 86);
-            this.textBox10.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox10.Location = new System.Drawing.Point(19, 70);
+            this.textBox10.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(56, 20);
+            this.textBox10.Size = new System.Drawing.Size(42, 16);
             this.textBox10.TabIndex = 6;
             this.textBox10.Text = "Age";
             // 
@@ -422,10 +420,10 @@
             this.textActivity.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textActivity.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textActivity.ForeColor = System.Drawing.Color.Teal;
-            this.textActivity.Location = new System.Drawing.Point(449, 116);
-            this.textActivity.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textActivity.Location = new System.Drawing.Point(337, 94);
+            this.textActivity.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textActivity.Name = "textActivity";
-            this.textActivity.Size = new System.Drawing.Size(71, 27);
+            this.textActivity.Size = new System.Drawing.Size(53, 22);
             this.textActivity.TabIndex = 5;
             // 
             // textGender
@@ -433,10 +431,10 @@
             this.textGender.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textGender.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textGender.ForeColor = System.Drawing.Color.Teal;
-            this.textGender.Location = new System.Drawing.Point(333, 116);
-            this.textGender.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textGender.Location = new System.Drawing.Point(250, 94);
+            this.textGender.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textGender.Name = "textGender";
-            this.textGender.Size = new System.Drawing.Size(71, 27);
+            this.textGender.Size = new System.Drawing.Size(53, 22);
             this.textGender.TabIndex = 4;
             // 
             // textHeight
@@ -444,10 +442,10 @@
             this.textHeight.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textHeight.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textHeight.ForeColor = System.Drawing.Color.Teal;
-            this.textHeight.Location = new System.Drawing.Point(221, 116);
-            this.textHeight.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textHeight.Location = new System.Drawing.Point(166, 94);
+            this.textHeight.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textHeight.Name = "textHeight";
-            this.textHeight.Size = new System.Drawing.Size(71, 27);
+            this.textHeight.Size = new System.Drawing.Size(53, 22);
             this.textHeight.TabIndex = 3;
             // 
             // textWeight
@@ -455,10 +453,10 @@
             this.textWeight.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textWeight.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textWeight.ForeColor = System.Drawing.Color.Teal;
-            this.textWeight.Location = new System.Drawing.Point(116, 116);
-            this.textWeight.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textWeight.Location = new System.Drawing.Point(87, 94);
+            this.textWeight.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textWeight.Name = "textWeight";
-            this.textWeight.Size = new System.Drawing.Size(71, 27);
+            this.textWeight.Size = new System.Drawing.Size(53, 22);
             this.textWeight.TabIndex = 2;
             // 
             // textAge
@@ -466,10 +464,10 @@
             this.textAge.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textAge.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textAge.ForeColor = System.Drawing.Color.Teal;
-            this.textAge.Location = new System.Drawing.Point(12, 116);
-            this.textAge.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textAge.Location = new System.Drawing.Point(9, 94);
+            this.textAge.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textAge.Name = "textAge";
-            this.textAge.Size = new System.Drawing.Size(71, 27);
+            this.textAge.Size = new System.Drawing.Size(53, 22);
             this.textAge.TabIndex = 1;
             // 
             // textBox4
@@ -477,10 +475,10 @@
             this.textBox4.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox4.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox4.ForeColor = System.Drawing.Color.Teal;
-            this.textBox4.Location = new System.Drawing.Point(12, 2);
-            this.textBox4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox4.Location = new System.Drawing.Point(9, 2);
+            this.textBox4.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(188, 27);
+            this.textBox4.Size = new System.Drawing.Size(141, 22);
             this.textBox4.TabIndex = 0;
             this.textBox4.Text = "Your BioMetrics";
             // 
@@ -494,10 +492,10 @@
             this.panel6.Controls.Add(this.textBox16);
             this.panel6.Controls.Add(this.textBox12);
             this.panel6.ForeColor = System.Drawing.Color.Teal;
-            this.panel6.Location = new System.Drawing.Point(496, 182);
-            this.panel6.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel6.Location = new System.Drawing.Point(372, 148);
+            this.panel6.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel6.Name = "panel6";
-            this.panel6.Size = new System.Drawing.Size(493, 254);
+            this.panel6.Size = new System.Drawing.Size(370, 206);
             this.panel6.TabIndex = 1;
             // 
             // button2
@@ -505,10 +503,10 @@
             this.button2.BackColor = System.Drawing.Color.Teal;
             this.button2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button2.ForeColor = System.Drawing.Color.White;
-            this.button2.Location = new System.Drawing.Point(281, 207);
-            this.button2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.button2.Location = new System.Drawing.Point(211, 168);
+            this.button2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(180, 31);
+            this.button2.Size = new System.Drawing.Size(135, 25);
             this.button2.TabIndex = 5;
             this.button2.Text = "Nutrition Plan";
             this.button2.UseVisualStyleBackColor = false;
@@ -518,10 +516,10 @@
             this.button1.BackColor = System.Drawing.Color.Teal;
             this.button1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.button1.ForeColor = System.Drawing.Color.White;
-            this.button1.Location = new System.Drawing.Point(33, 207);
-            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.button1.Location = new System.Drawing.Point(25, 168);
+            this.button1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(180, 31);
+            this.button1.Size = new System.Drawing.Size(135, 25);
             this.button1.TabIndex = 4;
             this.button1.Text = "Nutrition Plan";
             this.button1.UseVisualStyleBackColor = false;
@@ -531,10 +529,10 @@
             this.textBox18.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox18.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox18.ForeColor = System.Drawing.Color.Teal;
-            this.textBox18.Location = new System.Drawing.Point(29, 167);
-            this.textBox18.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox18.Location = new System.Drawing.Point(22, 136);
+            this.textBox18.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox18.Name = "textBox18";
-            this.textBox18.Size = new System.Drawing.Size(205, 27);
+            this.textBox18.Size = new System.Drawing.Size(154, 22);
             this.textBox18.TabIndex = 3;
             this.textBox18.Text = "Today Your\'s Plans";
             // 
@@ -543,10 +541,10 @@
             this.textBox17.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox17.Font = new System.Drawing.Font("Segoe UI Black", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox17.ForeColor = System.Drawing.Color.Black;
-            this.textBox17.Location = new System.Drawing.Point(83, 114);
-            this.textBox17.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox17.Location = new System.Drawing.Point(62, 93);
+            this.textBox17.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox17.Name = "textBox17";
-            this.textBox17.Size = new System.Drawing.Size(340, 49);
+            this.textBox17.Size = new System.Drawing.Size(255, 40);
             this.textBox17.TabIndex = 2;
             // 
             // textBox16
@@ -554,10 +552,10 @@
             this.textBox16.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox16.Font = new System.Drawing.Font("Segoe UI Black", 22F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox16.ForeColor = System.Drawing.Color.Black;
-            this.textBox16.Location = new System.Drawing.Point(133, 61);
-            this.textBox16.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox16.Location = new System.Drawing.Point(100, 50);
+            this.textBox16.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox16.Name = "textBox16";
-            this.textBox16.Size = new System.Drawing.Size(205, 49);
+            this.textBox16.Size = new System.Drawing.Size(154, 40);
             this.textBox16.TabIndex = 1;
             // 
             // textBox12
@@ -565,10 +563,10 @@
             this.textBox12.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox12.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox12.ForeColor = System.Drawing.Color.Teal;
-            this.textBox12.Location = new System.Drawing.Point(143, 16);
-            this.textBox12.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox12.Location = new System.Drawing.Point(107, 13);
+            this.textBox12.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox12.Name = "textBox12";
-            this.textBox12.Size = new System.Drawing.Size(205, 25);
+            this.textBox12.Size = new System.Drawing.Size(154, 20);
             this.textBox12.TabIndex = 0;
             this.textBox12.Text = "Today Your BMI is :";
             // 
@@ -580,10 +578,10 @@
             this.panel5.Controls.Add(this.pictureBox4);
             this.panel5.Controls.Add(this.textBox2);
             this.panel5.Controls.Add(this.monthCalendar1);
-            this.panel5.Location = new System.Drawing.Point(35, 31);
-            this.panel5.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel5.Location = new System.Drawing.Point(26, 25);
+            this.panel5.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel5.Name = "panel5";
-            this.panel5.Size = new System.Drawing.Size(412, 390);
+            this.panel5.Size = new System.Drawing.Size(309, 317);
             this.panel5.TabIndex = 0;
             // 
             // textBox3
@@ -591,10 +589,10 @@
             this.textBox3.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.textBox3.Font = new System.Drawing.Font("Segoe UI", 10F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox3.ForeColor = System.Drawing.Color.Teal;
-            this.textBox3.Location = new System.Drawing.Point(24, 329);
-            this.textBox3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox3.Location = new System.Drawing.Point(18, 267);
+            this.textBox3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(375, 23);
+            this.textBox3.Size = new System.Drawing.Size(281, 18);
             this.textBox3.TabIndex = 4;
             this.textBox3.Text = "\"Your only limit is you.Crush your target\"";
             this.textBox3.TextChanged += new System.EventHandler(this.textBox3_TextChanged);
@@ -602,10 +600,10 @@
             // pictureBox5
             // 
             this.pictureBox5.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox5.Image")));
-            this.pictureBox5.Location = new System.Drawing.Point(16, 31);
-            this.pictureBox5.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox5.Location = new System.Drawing.Point(12, 25);
+            this.pictureBox5.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(63, 39);
+            this.pictureBox5.Size = new System.Drawing.Size(47, 32);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox5.TabIndex = 3;
             this.pictureBox5.TabStop = false;
@@ -613,10 +611,10 @@
             // pictureBox4
             // 
             this.pictureBox4.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox4.Image")));
-            this.pictureBox4.Location = new System.Drawing.Point(331, 31);
-            this.pictureBox4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pictureBox4.Location = new System.Drawing.Point(248, 25);
+            this.pictureBox4.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(56, 39);
+            this.pictureBox4.Size = new System.Drawing.Size(42, 32);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox4.TabIndex = 2;
             this.pictureBox4.TabStop = false;
@@ -626,17 +624,17 @@
             this.textBox2.BackColor = System.Drawing.Color.Teal;
             this.textBox2.Font = new System.Drawing.Font("Segoe UI Black", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textBox2.ForeColor = System.Drawing.Color.White;
-            this.textBox2.Location = new System.Drawing.Point(84, 31);
-            this.textBox2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.textBox2.Location = new System.Drawing.Point(63, 25);
+            this.textBox2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(241, 34);
+            this.textBox2.Size = new System.Drawing.Size(182, 29);
             this.textBox2.TabIndex = 1;
             this.textBox2.Text = "  Mark Your Day Here  ";
             // 
             // monthCalendar1
             // 
-            this.monthCalendar1.Location = new System.Drawing.Point(60, 97);
-            this.monthCalendar1.Margin = new System.Windows.Forms.Padding(8, 7, 8, 7);
+            this.monthCalendar1.Location = new System.Drawing.Point(45, 79);
+            this.monthCalendar1.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
             this.monthCalendar1.Name = "monthCalendar1";
             this.monthCalendar1.TabIndex = 0;
             // 
@@ -646,30 +644,31 @@
             this.chart1.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
             this.chart1.Legends.Add(legend1);
-            this.chart1.Location = new System.Drawing.Point(531, 65);
-            this.chart1.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.chart1.Location = new System.Drawing.Point(398, 53);
+            this.chart1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.chart1.Name = "chart1";
             series1.ChartArea = "ChartArea1";
             series1.Legend = "Legend1";
             series1.Name = "Series1";
             this.chart1.Series.Add(series1);
-            this.chart1.Size = new System.Drawing.Size(307, 167);
+            this.chart1.Size = new System.Drawing.Size(230, 136);
             this.chart1.TabIndex = 2;
             this.chart1.Text = "chart1";
             // 
             // Dashboard
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1164, 516);
+            this.ClientSize = new System.Drawing.Size(873, 419);
             this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.chart1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
-            this.Margin = new System.Windows.Forms.Padding(3, 1, 3, 1);
+            this.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.Name = "Dashboard";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Dashboard";
+            this.Load += new System.EventHandler(this.Dashboard_Load_1);
             this.panel1.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();

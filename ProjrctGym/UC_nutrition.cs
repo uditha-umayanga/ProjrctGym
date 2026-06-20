@@ -8,10 +8,12 @@ namespace ProjrctGym
     public partial class UC_nutrition : UserControl
     {
         private string connectionString = @"Data Source=localhost;Initial Catalog=GymCareDB;Integrated Security=True";
+        private string currentUser;
 
-        public UC_nutrition()
+        public UC_nutrition(string username)
         {
             InitializeComponent();
+            currentUser = username;
         }
 
         private void UC_nutrition_Load(object sender, EventArgs e)
@@ -53,7 +55,20 @@ namespace ProjrctGym
                 {
                     conn.Open();
 
-                    //  Get Progress Level adjustments (calories, protein multiplier, workout days)
+                    // 1. Mulinma Current User ge Weight eka Database eken ganna
+                    decimal userWeight = 70m; // Default value ekak thiyagamu
+                    string weightQuery = "SELECT TOP 1 today_weight FROM gym_feedback WHERE username = @Username ORDER BY feedback_date DESC";
+                    using (SqlCommand cmdWeight = new SqlCommand(weightQuery, conn))
+                    {
+                        cmdWeight.Parameters.AddWithValue("@Username", currentUser);
+                        object result = cmdWeight.ExecuteScalar();
+                        if (result != null && result != DBNull.Value)
+                        {
+                            userWeight = Convert.ToDecimal(result);
+                        }
+                    }
+
+                    // Get Progress Level adjustments (calories, protein multiplier, workout days)
                     int calorieAdjust = 0;
                     decimal proteinMultiplier = 1.2m;
                     int workoutDays = 4;
@@ -81,11 +96,10 @@ namespace ProjrctGym
                     int baseCalories = goal == "Bulk" ? 2400 : 2000;
                     int finalCalories = baseCalories + calorieAdjust;
 
-                    // Protein target uses a flat reference weight since weight isn't collected on this screen.
-                    decimal referenceWeightKg = 70m;
-                    int finalProtein = (int)(referenceWeightKg * proteinMultiplier);
+                    // 2. Dan Hardcoded 70kg wenuwata, User ge aththa weight eka use karanawa
+                    int finalProtein = (int)(userWeight * proteinMultiplier);
 
-                    //  Get matching food items from SriLankanFoodItem table
+                    // Get matching food items from SriLankanFoodItem table
                     DataTable foodTable = new DataTable();
                     string foodQuery = "SELECT MealTime, FoodName, ServingSize, Calories, Protein_g, Carbs_g, Fat_g " +
                                         "FROM SriLankanFoodItem WHERE Category = @Goal OR Category = 'Both' " +
@@ -99,7 +113,6 @@ namespace ProjrctGym
                         }
                     }
 
-                   
                     DisplayPlan(goal, intensity, finalCalories, finalProtein, workoutDays, levelDescription, foodTable);
                 }
                 catch (Exception ex)

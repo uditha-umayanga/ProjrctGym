@@ -15,10 +15,12 @@ namespace ProjrctGym
     {
         
         private string connectionString = @"Data Source=localhost;Initial Catalog=GymCareDB;Integrated Security=True";
+        private string currentUser;
 
-        public UC_workout()
+        public UC_workout(string username)
         {
             InitializeComponent();
+            currentUser = username;
         }
 
         private void UC_workout_Load(object sender, EventArgs e)
@@ -29,8 +31,8 @@ namespace ProjrctGym
         private void LoadWorkoutData()
         {
             //database connection
-           
-            string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises";
+
+            string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises WHERE username = @Username";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -38,18 +40,24 @@ namespace ProjrctGym
                 {
                     connection.Open();
 
-                    using (SqlDataAdapter adapter = new SqlDataAdapter(query, connection))
+                    // Parameterized query ekak yawanna ona nisa SqlCommand ekak hadagamu
+                    using (SqlCommand command = new SqlCommand(query, connection))
                     {
-                        DataTable dataTable = new DataTable();
-                        adapter.Fill(dataTable);
+                        // currentUser variable eka query ekata pass karanawa
+                        command.Parameters.Add("@Username", SqlDbType.VarChar, 100).Value = currentUser;
 
-                       
-                        dataGridView1.DataSource = dataTable;
+                        using (SqlDataAdapter adapter = new SqlDataAdapter(command))
+                        {
+                            DataTable dataTable = new DataTable();
+                            adapter.Fill(dataTable);
+
+                            // DataGridView ekata data load karanawa
+                            dataGridView1.DataSource = dataTable;
+                        }
                     }
                 }
                 catch (Exception ex)
                 {
-                    
                     MessageBox.Show("Database Error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
