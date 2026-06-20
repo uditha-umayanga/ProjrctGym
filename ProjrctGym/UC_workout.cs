@@ -7,13 +7,13 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Data.SqlClient; 
+using System.Data.SqlClient;
 
 namespace ProjrctGym
 {
     public partial class UC_workout : UserControl
     {
-        
+
         private string connectionString = @"Data Source=localhost;Initial Catalog=GymCareDB;Integrated Security=True";
         private string currentUser;
 
@@ -32,7 +32,7 @@ namespace ProjrctGym
         {
             //database connection
 
-            string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises WHERE username = @Username";
+            string query = "SELECT ExerciseName, Sets, RepsOrDuration FROM dbo.PlanExercises";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
@@ -40,24 +40,18 @@ namespace ProjrctGym
                 {
                     connection.Open();
 
-                    // Parameterized query ekak yawanna ona nisa SqlCommand ekak hadagamu
-                    using (SqlCommand command = new SqlCommand(query, connection))
+                    using (SqlDataAdapter adapter = new SqlDataAdapter(query, connection))
                     {
-                        // currentUser variable eka query ekata pass karanawa
-                        command.Parameters.Add("@Username", SqlDbType.VarChar, 100).Value = currentUser;
+                        DataTable dataTable = new DataTable();
+                        adapter.Fill(dataTable);
 
-                        using (SqlDataAdapter adapter = new SqlDataAdapter(command))
-                        {
-                            DataTable dataTable = new DataTable();
-                            adapter.Fill(dataTable);
 
-                            // DataGridView ekata data load karanawa
-                            dataGridView1.DataSource = dataTable;
-                        }
+                        dataGridView1.DataSource = dataTable;
                     }
                 }
                 catch (Exception ex)
                 {
+
                     MessageBox.Show("Database Error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
