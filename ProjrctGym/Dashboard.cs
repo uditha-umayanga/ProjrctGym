@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Windows.Forms.DataVisualization.Charting;
+using System.Data.SqlClient;
 
 namespace ProjrctGym
 {
@@ -61,7 +63,7 @@ namespace ProjrctGym
         {
             
             UC_profile profile = new UC_profile(loggedInUser);
-            addUserControl(profile, "User Profile");
+            addUserControl(profile, "Dashboard");
         }
 
         private void pictureBox2_Click_1(object sender, EventArgs e)
@@ -98,7 +100,10 @@ namespace ProjrctGym
 
         private void Dashboard_Load_1(object sender, EventArgs e)
         {
-
+            // Immediately load the home dashboard (UC_profile) to ensure consistent UX
+            UC_profile profile = new UC_profile(loggedInUser);
+            addUserControl(profile, "Dashboard");
         }
+
     }
 }

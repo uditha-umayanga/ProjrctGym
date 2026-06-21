@@ -1,4 +1,4 @@
-﻿namespace ProjrctGym
+namespace ProjrctGym
 {
     partial class UC_profile
     {

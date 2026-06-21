@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Data;
 using System.Windows.Forms;
 using System.Data.SqlClient;
@@ -18,6 +18,7 @@ namespace ProjrctGym
 
         private void UC_nutrition_Load(object sender, EventArgs e)
         {
+            StyleUI();
            
             cmbGoal.Items.Clear();
             cmbGoal.Items.Add("Cut");
@@ -29,6 +30,121 @@ namespace ProjrctGym
             cmbIntensity.Items.Add("Moderate");
             cmbIntensity.Items.Add("Slow");
 
+        }
+
+        private void StyleUI()
+        {
+            this.BackColor = System.Drawing.Color.WhiteSmoke;
+
+            // --- Left Card: Settings ---
+            Panel leftCard = new Panel();
+            leftCard.BackColor = System.Drawing.Color.White;
+            leftCard.Location = new System.Drawing.Point(20, 20);
+            leftCard.Size = new System.Drawing.Size(280, this.Height - 40);
+            leftCard.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+            this.Controls.Add(leftCard);
+
+            // Title for Left Card
+            Label leftTitle = new Label();
+            leftTitle.Text = "Build Your Plan";
+            leftTitle.Font = new System.Drawing.Font("Segoe UI Black", 16F, System.Drawing.FontStyle.Bold);
+            leftTitle.ForeColor = System.Drawing.Color.Teal;
+            leftTitle.AutoSize = true;
+            leftTitle.Location = new System.Drawing.Point(20, 20);
+            leftCard.Controls.Add(leftTitle);
+
+            // Move existing controls to Left Card
+            this.Controls.Remove(lblGoal);
+            this.Controls.Remove(cmbGoal);
+            this.Controls.Remove(lblIntensity);
+            this.Controls.Remove(cmbIntensity);
+            this.Controls.Remove(btnGetPlan);
+
+            leftCard.Controls.Add(lblGoal);
+            leftCard.Controls.Add(cmbGoal);
+            leftCard.Controls.Add(lblIntensity);
+            leftCard.Controls.Add(cmbIntensity);
+            leftCard.Controls.Add(btnGetPlan);
+
+            // Style Left Controls
+            lblGoal.Text = "Fitness Goal";
+            lblGoal.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            lblGoal.Location = new System.Drawing.Point(20, 80);
+
+            cmbGoal.Location = new System.Drawing.Point(20, 105);
+            cmbGoal.Size = new System.Drawing.Size(240, 30);
+            cmbGoal.Font = new System.Drawing.Font("Segoe UI", 10F);
+            cmbGoal.DropDownStyle = ComboBoxStyle.DropDownList;
+
+            lblIntensity.Text = "Workout Intensity";
+            lblIntensity.Font = new System.Drawing.Font("Segoe UI Semibold", 10F);
+            lblIntensity.Location = new System.Drawing.Point(20, 150);
+
+            cmbIntensity.Location = new System.Drawing.Point(20, 175);
+            cmbIntensity.Size = new System.Drawing.Size(240, 30);
+            cmbIntensity.Font = new System.Drawing.Font("Segoe UI", 10F);
+            cmbIntensity.DropDownStyle = ComboBoxStyle.DropDownList;
+
+            btnGetPlan.Text = "Generate Nutrition Plan";
+            btnGetPlan.BackColor = System.Drawing.Color.Teal;
+            btnGetPlan.ForeColor = System.Drawing.Color.White;
+            btnGetPlan.FlatStyle = FlatStyle.Flat;
+            btnGetPlan.FlatAppearance.BorderSize = 0;
+            btnGetPlan.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            btnGetPlan.Location = new System.Drawing.Point(20, 240);
+            btnGetPlan.Size = new System.Drawing.Size(240, 45);
+            btnGetPlan.Cursor = Cursors.Hand;
+
+            // --- Right Card: Data Grid ---
+            Panel rightCard = new Panel();
+            rightCard.BackColor = System.Drawing.Color.White;
+            rightCard.Location = new System.Drawing.Point(320, 20);
+            rightCard.Size = new System.Drawing.Size(this.Width - 340, this.Height - 40);
+            rightCard.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            this.Controls.Add(rightCard);
+
+            // Move existing controls to Right Card
+            this.Controls.Remove(lblSummary);
+            this.Controls.Remove(dgvNutrition);
+            rightCard.Controls.Add(lblSummary);
+            rightCard.Controls.Add(dgvNutrition);
+
+            // Style Right Controls
+            lblSummary.Text = "Select your goal and intensity to see your personalized plan here.";
+            lblSummary.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Regular);
+            lblSummary.ForeColor = System.Drawing.Color.DimGray;
+            lblSummary.Location = new System.Drawing.Point(20, 20);
+            lblSummary.AutoSize = true;
+
+            // Style the DataGridView
+            dgvNutrition.Location = new System.Drawing.Point(20, 80);
+            dgvNutrition.Size = new System.Drawing.Size(rightCard.Width - 40, rightCard.Height - 100);
+            dgvNutrition.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            
+            dgvNutrition.BackgroundColor = System.Drawing.Color.White;
+            dgvNutrition.BorderStyle = BorderStyle.None;
+            dgvNutrition.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            dgvNutrition.DefaultCellStyle.SelectionBackColor = System.Drawing.Color.LightSeaGreen;
+            dgvNutrition.DefaultCellStyle.SelectionForeColor = System.Drawing.Color.White;
+            dgvNutrition.DefaultCellStyle.BackColor = System.Drawing.Color.White;
+            dgvNutrition.DefaultCellStyle.Font = new System.Drawing.Font("Segoe UI", 10F);
+            dgvNutrition.DefaultCellStyle.Padding = new Padding(5);
+            
+            dgvNutrition.RowHeadersVisible = false;
+            dgvNutrition.EnableHeadersVisualStyles = false;
+            
+            dgvNutrition.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dgvNutrition.ColumnHeadersDefaultCellStyle.BackColor = System.Drawing.Color.Teal;
+            dgvNutrition.ColumnHeadersDefaultCellStyle.ForeColor = System.Drawing.Color.White;
+            dgvNutrition.ColumnHeadersDefaultCellStyle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
+            dgvNutrition.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dgvNutrition.ColumnHeadersHeight = 40;
+            
+            dgvNutrition.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvNutrition.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvNutrition.ReadOnly = true;
+            dgvNutrition.AllowUserToAddRows = false;
+            dgvNutrition.RowTemplate.Height = 40;
         }
 
        
@@ -126,10 +242,12 @@ namespace ProjrctGym
         private void DisplayPlan(string goal, string intensity, int calories, int protein,
                                   int workoutDays, string levelDescription, DataTable foodTable)
         {
-            // Summary label above the grid (add a Label named lblSummary in the Designer if not already present)
+            // Summary label above the grid
             lblSummary.Text = $"Goal: {goal}   |   Intensity: {intensity}   |   " +
                                $"Target: {calories} kcal/day   |   Protein: {protein}g/day   |   " +
                                $"Workout Days: {workoutDays}/week\n{levelDescription}";
+            lblSummary.ForeColor = System.Drawing.Color.Teal;
+            lblSummary.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
 
             dgvNutrition.AutoGenerateColumns = true;
             dgvNutrition.DataSource = foodTable;

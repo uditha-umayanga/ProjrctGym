@@ -1,4 +1,4 @@
-﻿namespace ProjrctGym
+namespace ProjrctGym
 {
     partial class Dashboard
     {
@@ -76,7 +76,6 @@
             this.pictureBox5 = new System.Windows.Forms.PictureBox();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.textBox2 = new System.Windows.Forms.TextBox();
-            this.monthCalendar1 = new System.Windows.Forms.MonthCalendar();
             this.chart1 = new System.Windows.Forms.DataVisualization.Charting.Chart();
             this.panel1.SuspendLayout();
             this.panel4.SuspendLayout();
@@ -577,7 +576,7 @@
             this.panel5.Controls.Add(this.pictureBox5);
             this.panel5.Controls.Add(this.pictureBox4);
             this.panel5.Controls.Add(this.textBox2);
-            this.panel5.Controls.Add(this.monthCalendar1);
+            this.panel5.Controls.Add(this.chart1);
             this.panel5.Location = new System.Drawing.Point(26, 25);
             this.panel5.Margin = new System.Windows.Forms.Padding(2);
             this.panel5.Name = "panel5";
@@ -631,29 +630,28 @@
             this.textBox2.TabIndex = 1;
             this.textBox2.Text = "  Mark Your Day Here  ";
             // 
-            // monthCalendar1
-            // 
-            this.monthCalendar1.Location = new System.Drawing.Point(45, 79);
-            this.monthCalendar1.Margin = new System.Windows.Forms.Padding(6);
-            this.monthCalendar1.Name = "monthCalendar1";
-            this.monthCalendar1.TabIndex = 0;
-            // 
             // chart1
             // 
             chartArea1.Name = "ChartArea1";
             this.chart1.ChartAreas.Add(chartArea1);
             legend1.Name = "Legend1";
+            legend1.Enabled = false;
             this.chart1.Legends.Add(legend1);
-            this.chart1.Location = new System.Drawing.Point(398, 53);
-            this.chart1.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
+            this.chart1.Location = new System.Drawing.Point(18, 79);
+            this.chart1.Margin = new System.Windows.Forms.Padding(2);
             this.chart1.Name = "chart1";
             series1.ChartArea = "ChartArea1";
             series1.Legend = "Legend1";
             series1.Name = "Series1";
+            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Line;
+            series1.BorderWidth = 3;
+            series1.Color = System.Drawing.Color.Teal;
             this.chart1.Series.Add(series1);
-            this.chart1.Size = new System.Drawing.Size(230, 136);
-            this.chart1.TabIndex = 2;
+            this.chart1.Size = new System.Drawing.Size(275, 175);
+            this.chart1.TabIndex = 0;
             this.chart1.Text = "chart1";
+            // 
+
             // 
             // Dashboard
             // 
@@ -662,7 +660,6 @@
             this.ClientSize = new System.Drawing.Size(873, 419);
             this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.chart1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(2, 1, 2, 1);
             this.Name = "Dashboard";
@@ -724,7 +721,6 @@
         private System.Windows.Forms.PictureBox pictureBox5;
         private System.Windows.Forms.PictureBox pictureBox4;
         private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.MonthCalendar monthCalendar1;
         private System.Windows.Forms.Panel panel7;
         private System.Windows.Forms.PictureBox pictureBox11;
         private System.Windows.Forms.PictureBox pictureBox10;
