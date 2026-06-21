@@ -146,14 +146,13 @@ namespace ProjrctGym
             {
                 try
                 {
-                    // Textbox wala thiyena data tika frmReportViewer ekata pass karanawa
                     frmReportViewer reportForm = new frmReportViewer(
-                        currentUsername,     // Username eka
-                        textWeight.Text,     // Weight eka thiyena textbox eka
-                        textHeight.Text,     // Height eka thiyena textbox eka
-                        textActivity.Text,   // Activity level eka
-                        textGender.Text,     // Gender eka
-                        textBox16.Text       // BMI eka thiyena textbox eka
+                        currentUsername,
+                        textWeight.Text,
+                        textHeight.Text,
+                        textActivity.Text,
+                        textGender.Text,
+                        textBox16.Text
                     );
 
                     reportForm.Show();
@@ -163,6 +162,16 @@ namespace ProjrctGym
                     MessageBox.Show("Report eka open kireemedi doshayak: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

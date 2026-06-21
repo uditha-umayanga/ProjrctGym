@@ -6,10 +6,8 @@ namespace ProjrctGym
 {
     public partial class frmReportViewer : Form
     {
-        // Data tika thiyaganna variables hadagannawa
         private string r_username, r_weight, r_height, r_activity, r_gender, r_bmi;
 
-        // Constructor eka wenas karanawa parameters ganna puluwan wenna
         public frmReportViewer(string username, string weight, string height, string activity, string gender, string bmi)
         {
             InitializeComponent();
@@ -28,11 +26,9 @@ namespace ProjrctGym
             {
                 ReportDocument cryRpt = new ReportDocument();
 
-                // Oyage report eke nama methanata danna
                 string reportPath = Application.StartupPath + "\\ProfileReport.rpt";
                 cryRpt.Load(reportPath);
 
-                // Report eke hadapu Parameters walata form eken genapu data pass karanawa
                 cryRpt.SetParameterValue("pUsername", r_username);
                 cryRpt.SetParameterValue("pWeight", r_weight);
                 cryRpt.SetParameterValue("pHeight", r_height);
