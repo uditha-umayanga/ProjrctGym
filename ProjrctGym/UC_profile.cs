@@ -72,7 +72,7 @@ namespace ProjrctGym
                                 // Calculate Body Mass Index (BMI) precisely with decimal literals
                                 if (height > 0)
                                 {
-                                    
+
                                     decimal heightInMeters = height / 100.0M;
                                     decimal bmi = weight / (heightInMeters * heightInMeters);
 
@@ -122,12 +122,12 @@ namespace ProjrctGym
                         }
                         else
                         {
-                            textGender.Text = "Male"; 
+                            textGender.Text = "Male";
                         }
                     }
                     catch
                     {
-                        textGender.Text = "Male"; 
+                        textGender.Text = "Male";
                     }
                 }
             }
@@ -139,6 +139,30 @@ namespace ProjrctGym
 
         private void textBox14_TextChanged(object sender, EventArgs e)
         {
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            {
+                try
+                {
+                    // Textbox wala thiyena data tika frmReportViewer ekata pass karanawa
+                    frmReportViewer reportForm = new frmReportViewer(
+                        currentUsername,     // Username eka
+                        textWeight.Text,     // Weight eka thiyena textbox eka
+                        textHeight.Text,     // Height eka thiyena textbox eka
+                        textActivity.Text,   // Activity level eka
+                        textGender.Text,     // Gender eka
+                        textBox16.Text       // BMI eka thiyena textbox eka
+                    );
+
+                    reportForm.Show();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Report eka open kireemedi doshayak: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+            }
         }
     }
 }
