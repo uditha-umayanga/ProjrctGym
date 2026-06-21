@@ -100,5 +100,10 @@ namespace ProjrctGym
                     MessageBoxIcon.Error);
             }
         }
+
+        private void homePage_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

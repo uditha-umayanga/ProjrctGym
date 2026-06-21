@@ -231,10 +231,54 @@ namespace ProjrctGym
 </body>
 </html>";
 
-                // Save to temp file and open
-                string filePath = Path.Combine(Path.GetTempPath(), $"GymCare_Report_{username}_{DateTime.Now.Ticks}.html");
-                File.WriteAllText(filePath, html);
-                Process.Start(new ProcessStartInfo(filePath) { UseShellExecute = true });
+                // Save HTML to temp file
+                string htmlFilePath = Path.Combine(Path.GetTempPath(), $"GymCare_Report_{username}_{DateTime.Now.Ticks}.html");
+                File.WriteAllText(htmlFilePath, html);
+
+                // Define the PDF output path in the user's Downloads folder
+                string pdfFileName = $"GymCare_Report_{username}_{DateTime.Now.ToString("yyyyMMdd_HHmmss")}.pdf";
+                string pdfFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Downloads", pdfFileName);
+
+                // Find MS Edge executable path
+                string edgePath = @"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe";
+                if (!File.Exists(edgePath))
+                {
+                    edgePath = @"C:\Program Files\Microsoft\Edge\Application\msedge.exe";
+                }
+                
+                if (File.Exists(edgePath))
+                {
+                    // Convert HTML to PDF using Edge Headless
+                    ProcessStartInfo psi = new ProcessStartInfo
+                    {
+                        FileName = edgePath,
+                        Arguments = $"--headless --disable-gpu --print-to-pdf=\"{pdfFilePath}\" \"{htmlFilePath}\"",
+                        UseShellExecute = false,
+                        CreateNoWindow = true
+                    };
+
+                    using (Process p = Process.Start(psi))
+                    {
+                        p.WaitForExit(10000); // Wait up to 10 seconds
+                    }
+
+                    if (File.Exists(pdfFilePath))
+                    {
+                        // Open the generated PDF
+                        Process.Start(new ProcessStartInfo(pdfFilePath) { UseShellExecute = true });
+                        System.Windows.Forms.MessageBox.Show($"Report downloaded successfully to your Downloads folder!\n\nFile: {pdfFileName}", "Download Complete", System.Windows.Forms.MessageBoxButtons.OK, System.Windows.Forms.MessageBoxIcon.Information);
+                    }
+                    else
+                    {
+                        // Fallback to HTML if PDF generation somehow failed
+                        Process.Start(new ProcessStartInfo(htmlFilePath) { UseShellExecute = true });
+                    }
+                }
+                else
+                {
+                    // Fallback to HTML if Edge is not found
+                    Process.Start(new ProcessStartInfo(htmlFilePath) { UseShellExecute = true });
+                }
             }
             catch (Exception ex)
             {
