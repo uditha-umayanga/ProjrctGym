@@ -9,7 +9,7 @@ namespace ProjrctGym
     public partial class UC_profile : UserControl
     {
         private string connectionString = @"Data Source=.;Initial Catalog=GymCareDB;Integrated Security=True";
-        private string currentUsername = "uditha"; // Default fallback value
+        private string currentUsername;
         private Label lblBmiStatus; // Label to show BMI category
         private Chart chart1;
 
